@@ -1,79 +1,139 @@
 {
   "snapshot_date": "2026-12-03",
-  "fetched_at": "2026-12-03T05:46:58Z",
-  "paper_count": 26,
+  "fetched_at": "2026-12-03T08:48:07Z",
+  "paper_count": 45,
   "papers": [
     {
       "arxiv_id": "2612.03216",
       "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
-      "upvotes": 40,
+      "upvotes": 50,
       "published_at": "2026-12-02T00:00:00.000Z"
     },
     {
       "arxiv_id": "2612.01413",
       "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
-      "upvotes": 30,
+      "upvotes": 50,
       "published_at": "2026-12-01T00:00:00.000Z"
     },
     {
-      "arxiv_id": "2612.04169",
-      "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
-      "upvotes": 28,
+      "arxiv_id": "2612.04349",
+      "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+      "upvotes": 48,
       "published_at": "2026-12-02T00:00:00.000Z"
     },
     {
       "arxiv_id": "2612.03900",
       "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
-      "upvotes": 19,
+      "upvotes": 41,
+      "published_at": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.04169",
+      "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+      "upvotes": 38,
+      "published_at": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.02557",
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "upvotes": 37,
+      "published_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.04359",
+      "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+      "upvotes": 34,
       "published_at": "2026-12-02T00:00:00.000Z"
     },
     {
       "arxiv_id": "2611.36706",
       "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
-      "upvotes": 18,
+      "upvotes": 25,
       "published_at": "2026-11-26T00:00:00.000Z"
     },
     {
-      "arxiv_id": "2612.02557",
-      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
-      "upvotes": 13,
+      "arxiv_id": "2612.04362",
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "upvotes": 18,
+      "published_at": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.04177",
+      "title": "JeVLM: System 1.5 Made Easy for VLMs",
+      "upvotes": 15,
+      "published_at": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.02632",
+      "title": "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding",
+      "upvotes": 14,
       "published_at": "2026-12-01T00:00:00.000Z"
     },
     {
       "arxiv_id": "2611.30134",
       "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
-      "upvotes": 9,
+      "upvotes": 11,
       "published_at": "2026-11-23T00:00:00.000Z"
     },
     {
-      "arxiv_id": "2612.04359",
-      "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
-      "upvotes": 8,
-      "published_at": "2026-12-02T00:00:00.000Z"
-    },
-    {
-      "arxiv_id": "2611.40798",
-      "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
-      "upvotes": 6,
-      "published_at": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "arxiv_id": "2612.03230",
-      "title": "STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification",
-      "upvotes": 4,
+      "arxiv_id": "2612.04354",
+      "title": "Rover: Interaction-Preserving Video Reshooting",
+      "upvotes": 10,
       "published_at": "2026-12-02T00:00:00.000Z"
     },
     {
       "arxiv_id": "2612.04209",
       "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
-      "upvotes": 4,
+      "upvotes": 8,
       "published_at": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.03230",
+      "title": "STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification",
+      "upvotes": 7,
+      "published_at": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2611.40798",
+      "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+      "upvotes": 7,
+      "published_at": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.04228",
+      "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+      "upvotes": 6,
+      "published_at": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.00589",
+      "title": "VERVE: Verified Visual Search",
+      "upvotes": 6,
+      "published_at": "2026-12-01T00:00:00.000Z"
     },
     {
       "arxiv_id": "2611.40797",
       "title": "Exceeding Structural Pruning for Diffusion Transformers without Training",
+      "upvotes": 5,
+      "published_at": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.03426",
+      "title": "MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision",
+      "upvotes": 5,
+      "published_at": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.00098",
+      "title": "EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation",
       "upvotes": 4,
       "published_at": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.02942",
+      "title": "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory",
+      "upvotes": 4,
+      "published_at": "2026-12-02T00:00:00.000Z"
     },
     {
       "arxiv_id": "2612.00215",
@@ -82,10 +142,28 @@
       "published_at": "2026-11-30T00:00:00.000Z"
     },
     {
-      "arxiv_id": "2612.03426",
-      "title": "MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision",
+      "arxiv_id": "2612.03790",
+      "title": "PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction",
       "upvotes": 3,
       "published_at": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2611.31891",
+      "title": "Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents",
+      "upvotes": 3,
+      "published_at": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2611.35460",
+      "title": "Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds",
+      "upvotes": 2,
+      "published_at": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.01173",
+      "title": "RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video",
+      "upvotes": 2,
+      "published_at": "2026-12-01T00:00:00.000Z"
     },
     {
       "arxiv_id": "2611.35928",
@@ -94,16 +172,40 @@
       "published_at": "2026-11-26T00:00:00.000Z"
     },
     {
-      "arxiv_id": "2611.31891",
-      "title": "Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents",
+      "arxiv_id": "2612.03165",
+      "title": "DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation",
       "upvotes": 2,
+      "published_at": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.03722",
+      "title": "Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos",
+      "upvotes": 1,
+      "published_at": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2611.32828",
+      "title": "SAVERA: Bridging Frozen Vision and Language Models via Sparse Alignment and Visual Evidence Reuse",
+      "upvotes": 1,
       "published_at": "2026-11-24T00:00:00.000Z"
     },
     {
-      "arxiv_id": "2612.00589",
-      "title": "VERVE: Verified Visual Search",
-      "upvotes": 2,
+      "arxiv_id": "2612.02421",
+      "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+      "upvotes": 1,
       "published_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.03065",
+      "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+      "upvotes": 1,
+      "published_at": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.04257",
+      "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
+      "upvotes": 1,
+      "published_at": "2026-12-02T00:00:00.000Z"
     },
     {
       "arxiv_id": "2611.41860",
@@ -136,12 +238,6 @@
       "published_at": "2026-12-02T00:00:00.000Z"
     },
     {
-      "arxiv_id": "2612.03165",
-      "title": "DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation",
-      "upvotes": 1,
-      "published_at": "2026-12-02T00:00:00.000Z"
-    },
-    {
       "arxiv_id": "2612.02425",
       "title": "Characterizing Latent Reasoning Dynamics in LLMs",
       "upvotes": 1,
@@ -152,6 +248,24 @@
       "title": "Supervise Relations, Not Answers: Relational State Identification for Spatial World Models",
       "upvotes": 1,
       "published_at": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.02018",
+      "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+      "upvotes": 0,
+      "published_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.03522",
+      "title": "SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models",
+      "upvotes": 0,
+      "published_at": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2611.39279",
+      "title": "EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation",
+      "upvotes": 0,
+      "published_at": "2026-11-29T00:00:00.000Z"
     },
     {
       "arxiv_id": "2612.02530",

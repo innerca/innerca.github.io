@@ -1,23 +1,52 @@
 {
-  "generated_at": "2026-12-03T05:46:59Z",
+  "generated_at": "2026-12-03T08:48:09Z",
   "window_days": 180,
   "topn_per_field": 20,
   "fields": {
     "cs.AI": [
       {
-        "paper_id": "2611.08647",
-        "title": "IWIBench: Evaluating Gradient-Free Model Driven Intra-weight Injection",
-        "heat_score": 68.43,
+        "paper_id": "2611.03685",
+        "title": "LOLPlay: Benchmarking Real-Time Visual Agents in League of Legends",
+        "heat_score": 63.29,
         "field_rank": 1,
         "badges": [
           "Hot"
         ]
       },
       {
+        "paper_id": "2611.35187",
+        "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+        "heat_score": 62.0,
+        "field_rank": 3,
+        "badges": [
+          "Hot",
+          "Rising"
+        ]
+      },
+      {
         "paper_id": "2611.22115",
         "title": "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks",
         "heat_score": 62.0,
+        "field_rank": 5,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2507.11662",
+        "title": "Let's Think in Two Steps: Mitigating Agreement Bias in MLLMs with Self-Grounded Verification",
+        "heat_score": 62.0,
         "field_rank": 2,
+        "badges": [
+          "Hot",
+          "Rising"
+        ]
+      },
+      {
+        "paper_id": "2611.08647",
+        "title": "IWIBench: Evaluating Gradient-Free Model Driven Intra-weight Injection",
+        "heat_score": 62.0,
+        "field_rank": 4,
         "badges": [
           "Hot"
         ]
@@ -26,16 +55,7 @@
         "paper_id": "2611.07624",
         "title": "Beneath the Surface: What We Overlook When We Talk About Agent Evolution",
         "heat_score": 62.0,
-        "field_rank": 3,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2611.03685",
-        "title": "LOLPlay: Benchmarking Real-Time Visual Agents in League of Legends",
-        "heat_score": 62.0,
-        "field_rank": 4,
+        "field_rank": 6,
         "badges": [
           "Hot"
         ]
@@ -44,6 +64,16 @@
         "paper_id": "2610.28698",
         "title": "Scaling in Games: Continued Pre-Training For Embodied Agents In Diverse Virtual Worlds",
         "heat_score": 60.5,
+        "field_rank": 10,
+        "badges": [
+          "Hot",
+          "Rising"
+        ]
+      },
+      {
+        "paper_id": "2507.19364",
+        "title": "From the Fluency Fallacy to the Micro-to-Macro Validity Gap: Opportunities and Pitfalls of LLMs in Social Simulation",
+        "heat_score": 60.5,
         "field_rank": 7,
         "badges": [
           "Hot",
@@ -51,20 +81,20 @@
         ]
       },
       {
-        "paper_id": "2504.06188",
-        "title": "SkillFlow: Scalable and Efficient Agent Skill Retrieval System",
+        "paper_id": "2609.19526",
+        "title": "Self Improvement via Fast Tree-search",
         "heat_score": 60.5,
-        "field_rank": 5,
+        "field_rank": 8,
         "badges": [
           "Hot",
           "Rising"
         ]
       },
       {
-        "paper_id": "2609.21293",
-        "title": "GameASG-Bench: Benchmarking Autonomous Software Generation for Game Development",
+        "paper_id": "2505.23686",
+        "title": "ROTATE: Regret-driven Open-ended Training for Ad Hoc Teamwork",
         "heat_score": 60.5,
-        "field_rank": 6,
+        "field_rank": 9,
         "badges": [
           "Hot",
           "Rising"
@@ -74,7 +104,7 @@
         "paper_id": "2609.04298",
         "title": "Harbor Adapters and Harbor-Index: Infrastructure and a Curated Meta-Dataset for Large-Scale Agentic Evaluation",
         "heat_score": 60.5,
-        "field_rank": 8,
+        "field_rank": 11,
         "badges": [
           "Hot",
           "Rising"
@@ -84,7 +114,7 @@
         "paper_id": "2610.08621",
         "title": "Recursive Game Creator: An Agentic Product-Level Experience-Oriented Game Harness",
         "heat_score": 59.21,
-        "field_rank": 9,
+        "field_rank": 12,
         "badges": [
           "Hot"
         ]
@@ -93,51 +123,24 @@
         "paper_id": "2609.25366",
         "title": "From Decorative to Load-Bearing: Task Difficulty Shapes the Causal Role of Chain-of-Thought",
         "heat_score": 59.21,
-        "field_rank": 10,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2609.22951",
-        "title": "AgentRouter: Heterogeneous Model Routing for Cost-Optimal Multi-Step Agentic Workflows",
-        "heat_score": 59.21,
-        "field_rank": 11,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2609.04565",
-        "title": "Extremely Sparse Supervision Incentivizes Reasoning Ability",
-        "heat_score": 59.21,
-        "field_rank": 12,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2611.08946",
-        "title": "Flex-RSI: Benchmarking Recursive Self-Improvement of Frontier Agents",
-        "heat_score": 58.14,
         "field_rank": 13,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2610.21055",
-        "title": "Athanor: An Agent-Native System for Autonomous Post-Training Research",
-        "heat_score": 57.93,
+        "paper_id": "2611.35183",
+        "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+        "heat_score": 58.14,
         "field_rank": 14,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2609.32259",
-        "title": "Prefill-Free Cross-Family KV Cache Transfer for Heterogeneous Multi-Agent LLMs",
-        "heat_score": 57.93,
+        "paper_id": "2611.37408",
+        "title": "Subspace-Focused Search for Optimal Coalition Structure Generation",
+        "heat_score": 58.14,
         "field_rank": 15,
         "badges": [
           "Hot"
@@ -153,10 +156,19 @@
         ]
       },
       {
-        "paper_id": "2609.22682",
-        "title": "Self-Organizing Agent Teams Learn to Reason Together",
+        "paper_id": "2609.12265",
+        "title": "GTA: Graph Theory Agent and Benchmark for Algorithmic Graph Reasoning with LLMs",
         "heat_score": 57.93,
         "field_rank": 17,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2609.09853",
+        "title": "The Era by Eon Benchmark: A Generated Enterprise Estate with Exact Ground Truth for Benchmarking LLM Agents",
+        "heat_score": 57.93,
+        "field_rank": 18,
         "badges": [
           "Hot"
         ]
@@ -165,24 +177,15 @@
         "paper_id": "2609.04239",
         "title": "EXAONE Forecast for Finance",
         "heat_score": 57.93,
-        "field_rank": 18,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2609.04564",
-        "title": "La Agente \\'Optima: Towards Agentic Self-Driving Laboratories",
-        "heat_score": 57.93,
         "field_rank": 19,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2609.03236",
-        "title": "Speculative Macro Commit for Faster Tool-Using Agents",
-        "heat_score": 57.93,
+        "paper_id": "2611.25404",
+        "title": "Toward a Science of AI Agent Societies",
+        "heat_score": 56.86,
         "field_rank": 20,
         "badges": [
           "Hot"
@@ -191,19 +194,10 @@
     ],
     "cs.LG": [
       {
-        "paper_id": "2611.03953",
-        "title": "P$^2$-MOPD: Accelerating Multi-Teacher On-Policy Distillation via Parameter Priors",
-        "heat_score": 64.57,
-        "field_rank": 1,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
         "paper_id": "2611.28227",
         "title": "Feedback Shortcut: Speculative Decoding for Latent Feedback Transformers",
-        "heat_score": 62.0,
-        "field_rank": 3,
+        "heat_score": 63.29,
+        "field_rank": 1,
         "badges": [
           "Hot"
         ]
@@ -236,10 +230,19 @@
         ]
       },
       {
-        "paper_id": "2609.21032",
-        "title": "Scaling Discovery through Test-Time Communication",
+        "paper_id": "2611.03953",
+        "title": "P$^2$-MOPD: Accelerating Multi-Teacher On-Policy Distillation via Parameter Priors",
+        "heat_score": 62.0,
+        "field_rank": 3,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2609.31633",
+        "title": "Enhancing generalization in endwall film cooling prediction: Incorporating the superposition principle into transformer-based neural operators",
         "heat_score": 60.5,
-        "field_rank": 7,
+        "field_rank": 6,
         "badges": [
           "Hot",
           "Rising"
@@ -249,37 +252,17 @@
         "paper_id": "2407.18897",
         "title": "Small Molecule Optimization with Large Language Models",
         "heat_score": 60.5,
+        "field_rank": 7,
+        "badges": [
+          "Hot",
+          "Rising"
+        ]
+      },
+      {
+        "paper_id": "2609.03294",
+        "title": "Latent Energy Action Planning with World Models",
+        "heat_score": 60.5,
         "field_rank": 8,
-        "badges": [
-          "Hot",
-          "Rising"
-        ]
-      },
-      {
-        "paper_id": "2609.04339",
-        "title": "Modular Deep Recurrent Neural Network: Application to Quadrotors",
-        "heat_score": 60.5,
-        "field_rank": 6,
-        "badges": [
-          "Hot",
-          "Rising"
-        ]
-      },
-      {
-        "paper_id": "2609.04540",
-        "title": "Mitra-v2 Technical Report",
-        "heat_score": 60.5,
-        "field_rank": 9,
-        "badges": [
-          "Hot",
-          "Rising"
-        ]
-      },
-      {
-        "paper_id": "2609.02998",
-        "title": "Verify Before You Distill: Prompt-Level Teacher Gating for On-Policy Distillation",
-        "heat_score": 60.5,
-        "field_rank": 10,
         "badges": [
           "Hot",
           "Rising"
@@ -289,7 +272,16 @@
         "paper_id": "2610.20748",
         "title": "Interpreting Language Model Parameters",
         "heat_score": 59.21,
-        "field_rank": 11,
+        "field_rank": 9,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2610.10657",
+        "title": "Beyond Owls: Subliminal Learning Can Transfer Learned Capabilities and Backdoors",
+        "heat_score": 59.21,
+        "field_rank": 10,
         "badges": [
           "Hot"
         ]
@@ -298,7 +290,7 @@
         "paper_id": "2609.17560",
         "title": "Pay Only for Disagreement: Certified No-Regression Verdicts for Model Updates with Matching Label-Complexity Bounds",
         "heat_score": 59.21,
-        "field_rank": 12,
+        "field_rank": 11,
         "badges": [
           "Hot"
         ]
@@ -307,7 +299,7 @@
         "paper_id": "2610.28699",
         "title": "Reinforcement learning for hardware acceleration and system-level optimization on FPGA and integrated-circuit platforms: A survey",
         "heat_score": 57.93,
-        "field_rank": 13,
+        "field_rank": 12,
         "badges": [
           "Hot"
         ]
@@ -316,14 +308,23 @@
         "paper_id": "2609.17653",
         "title": "Reflect, Revise, Reuse: Training-Free Skill Evolution for GUI Agents",
         "heat_score": 57.93,
+        "field_rank": 13,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2512.07875",
+        "title": "Softly Symbolifying Kolmogorov-Arnold Networks",
+        "heat_score": 56.64,
         "field_rank": 14,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2610.11506",
-        "title": "Compactness and Consistency: A Conjoint Framework for Deep Graph Clustering",
+        "paper_id": "2610.10623",
+        "title": "Recurrent Self-Improvement: Dynamic Cross-Loop On-Policy Distillation for Looped Language Models",
         "heat_score": 56.64,
         "field_rank": 15,
         "badges": [
@@ -331,8 +332,8 @@
         ]
       },
       {
-        "paper_id": "2609.26866",
-        "title": "Marginally Correct Tool Caches Can Reverse Group-Normalized Policy Updates",
+        "paper_id": "2609.19476",
+        "title": "Search at the Cost of Sampling: Nearly-Instant Latent Space Bayesian Optimization",
         "heat_score": 56.64,
         "field_rank": 16,
         "badges": [
@@ -349,27 +350,27 @@
         ]
       },
       {
-        "paper_id": "2609.09662",
-        "title": "PELM: Power Efficient On-Device LLM Inference with Speculative Decoding and Dynamic Voltage Frequency Scaling",
-        "heat_score": 56.64,
+        "paper_id": "2610.22543",
+        "title": "On the SPOT: Enhancing Speculative Decoding for Diffusion Language Models via Commit-Order Prediction",
+        "heat_score": 55.36,
         "field_rank": 18,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2611.08490",
-        "title": "FasterRW: An Efficient Prior-Assisted Random Walk Solver for Thermal Analysis",
-        "heat_score": 55.57,
+        "paper_id": "2610.23820",
+        "title": "CocoRNA: Collective RNA Design with Cooperative Multi-agent Reinforcement Learning",
+        "heat_score": 55.36,
         "field_rank": 19,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2611.00422",
-        "title": "A Spectral Renormalization-Group View of Learning",
-        "heat_score": 55.57,
+        "paper_id": "2610.10666",
+        "title": "Explaining the Saliency Map Sparsity of Adversarially-Trained Neural Networks",
+        "heat_score": 55.36,
         "field_rank": 20,
         "badges": [
           "Hot"
@@ -378,27 +379,27 @@
     ],
     "cs.CL": [
       {
-        "paper_id": "2611.33307",
-        "title": "Lost in Translation, Not in Confidence: Benchmarking and Calibrating Multilingual Decision Models",
-        "heat_score": 73.29,
+        "paper_id": "2611.21056",
+        "title": "Evaluation-Free Recursive Self-Improvement for Coding Agents",
+        "heat_score": 74.57,
         "field_rank": 1,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2611.21056",
-        "title": "Evaluation-Free Recursive Self-Improvement for Coding Agents",
-        "heat_score": 72.0,
+        "paper_id": "2611.33307",
+        "title": "Lost in Translation, Not in Confidence: Benchmarking and Calibrating Multilingual Decision Models",
+        "heat_score": 73.29,
         "field_rank": 2,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2611.00883",
-        "title": "Random Is Almost Enough? Stable and Low-Cost Benchmark Compression via BestRand",
-        "heat_score": 63.29,
+        "paper_id": "2611.03998",
+        "title": "Dory1.0-4B: A Looped Normalized-GPT",
+        "heat_score": 67.14,
         "field_rank": 3,
         "badges": [
           "Hot"
@@ -408,7 +409,7 @@
         "paper_id": "2611.23386",
         "title": "Chorus: Shared N-gram Embeddings with Layer-wise Adaptation",
         "heat_score": 62.0,
-        "field_rank": 6,
+        "field_rank": 5,
         "badges": [
           "Hot"
         ]
@@ -417,7 +418,7 @@
         "paper_id": "2611.24576",
         "title": "Late Entry in Looped Language Models",
         "heat_score": 62.0,
-        "field_rank": 7,
+        "field_rank": 6,
         "badges": [
           "Hot"
         ]
@@ -426,7 +427,7 @@
         "paper_id": "2611.17811",
         "title": "AI Reviews Are Biased Towards the Appendix",
         "heat_score": 62.0,
-        "field_rank": 8,
+        "field_rank": 7,
         "badges": [
           "Hot"
         ]
@@ -435,23 +436,14 @@
         "paper_id": "2611.13560",
         "title": "Are Dense Rewards Worth Their Tokens in GRPO?",
         "heat_score": 62.0,
-        "field_rank": 9,
+        "field_rank": 8,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2611.03998",
-        "title": "Dory1.0-4B: A Looped Normalized-GPT",
-        "heat_score": 62.0,
-        "field_rank": 5,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2611.00616",
-        "title": "Enhancing Language Model Reasoning with Structured Multi-Level Modeling",
+        "paper_id": "2604.08567",
+        "title": "Multi-User Large Language Model Agents",
         "heat_score": 62.0,
         "field_rank": 4,
         "badges": [
@@ -460,10 +452,19 @@
         ]
       },
       {
+        "paper_id": "2611.00883",
+        "title": "Random Is Almost Enough? Stable and Low-Cost Benchmark Compression via BestRand",
+        "heat_score": 62.0,
+        "field_rank": 9,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
         "paper_id": "2610.00087",
         "title": "Legal text classification in Korean sexual offense cases: from traditional machine learning to large language models with XAI insights",
         "heat_score": 60.5,
-        "field_rank": 13,
+        "field_rank": 12,
         "badges": [
           "Hot",
           "Rising"
@@ -473,46 +474,6 @@
         "paper_id": "2610.00223",
         "title": "A Holistic Assessment of the Carbon Footprint of Noor, a Very Large Arabic Language Model",
         "heat_score": 60.5,
-        "field_rank": 11,
-        "badges": [
-          "Hot",
-          "Rising"
-        ]
-      },
-      {
-        "paper_id": "2609.30652",
-        "title": "Recursive Self-Improvement via On-Policy Distillation for Reasoning",
-        "heat_score": 60.5,
-        "field_rank": 15,
-        "badges": [
-          "Hot",
-          "Rising"
-        ]
-      },
-      {
-        "paper_id": "2609.29349",
-        "title": "ArGuard Shared Task: Harmful Content Detection in Arabic Memes and LLM Prompts",
-        "heat_score": 60.5,
-        "field_rank": 12,
-        "badges": [
-          "Hot",
-          "Rising"
-        ]
-      },
-      {
-        "paper_id": "2609.12191",
-        "title": "GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents",
-        "heat_score": 60.5,
-        "field_rank": 16,
-        "badges": [
-          "Hot",
-          "Rising"
-        ]
-      },
-      {
-        "paper_id": "2609.12541",
-        "title": "Agent as Policy for Robotic Manipulation",
-        "heat_score": 60.5,
         "field_rank": 10,
         "badges": [
           "Hot",
@@ -520,46 +481,81 @@
         ]
       },
       {
-        "paper_id": "2609.04434",
-        "title": "What Attention Recalls and Recurrence Controls in Hybrid Language Models",
+        "paper_id": "2609.32160",
+        "title": "Typed Decision Models: An Early Evidence Audit and Evaluation Checklist",
         "heat_score": 60.5,
+        "field_rank": 11,
+        "badges": [
+          "Hot",
+          "Rising"
+        ]
+      },
+      {
+        "paper_id": "2611.24959",
+        "title": "ICARE: cross-domain text classification with incremental class-aware representation and distillation learning",
+        "heat_score": 59.43,
+        "field_rank": 13,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2610.32318",
+        "title": "System One models Are Not Better Rerankers",
+        "heat_score": 59.21,
         "field_rank": 14,
         "badges": [
-          "Hot",
-          "Rising"
+          "Hot"
         ]
       },
       {
-        "paper_id": "2609.04539",
-        "title": "A Calibrated Reflection Approach for Enhancing Confidence Estimation in LLMs",
-        "heat_score": 60.5,
+        "paper_id": "2609.02942",
+        "title": "Judging LLM-as-a-Judge: Concerning Rubric Artifacts in LLM-based Automated Text Generation Evaluation",
+        "heat_score": 59.21,
+        "field_rank": 15,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2611.06062",
+        "title": "Adapting Qwen3 to Tajik from 0.6B to 8B: Lower Text Loss Did Not Mean Better Understanding",
+        "heat_score": 58.14,
+        "field_rank": 16,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2609.39045",
+        "title": "RSIGame: Autonomous Agentic Game Development with Recursive Self-improvement",
+        "heat_score": 57.93,
         "field_rank": 17,
         "badges": [
-          "Hot",
-          "Rising"
+          "Hot"
         ]
       },
       {
-        "paper_id": "2609.22098",
-        "title": "TreeSpark: Calibrated, Load-Adaptive Draft Trees for Semi-Autoregressive Speculative Decoding",
-        "heat_score": 59.21,
+        "paper_id": "2609.27086",
+        "title": "NADI 2026: The Second Multidialectal Arabic Speech Processing Shared Task",
+        "heat_score": 57.93,
         "field_rank": 18,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2611.00592",
-        "title": "Saidzoda-Tajik-E5-Large: Fine-Tuning a 560M Embedder for Tajik Retrieval",
-        "heat_score": 58.14,
+        "paper_id": "2611.15538",
+        "title": "Faithful in Steps: Improving Generalization and Citation in RAG via Query Decomposition",
+        "heat_score": 56.86,
         "field_rank": 19,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2610.20993",
-        "title": "One Bias Score, Two Factors: How Mitigations Affect Option Bias in Multiple-Choice Evaluation",
+        "paper_id": "2610.41576",
+        "title": "Saidzoda-Tajik-LFM-2.6B: Adapting a 2.6B Hybrid Model to Tajik Tool Calling, and What Continued Pretraining Takes Away",
         "heat_score": 56.64,
         "field_rank": 20,
         "badges": [
@@ -572,7 +568,7 @@
         "paper_id": "2611.17767",
         "title": "Learning Anisotropic Prediction Targets for Flow Models",
         "heat_score": 62.0,
-        "field_rank": 2,
+        "field_rank": 1,
         "badges": [
           "Hot"
         ]
@@ -581,26 +577,36 @@
         "paper_id": "2611.07392",
         "title": "WeLM-Image: A Unified Image Generation Model towards Visual Intelligence",
         "heat_score": 62.0,
-        "field_rank": 3,
+        "field_rank": 2,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2505.11581",
-        "title": "Questioning Representational Optimism in Deep Learning: The Fractured Entangled Representation Hypothesis",
-        "heat_score": 62.0,
-        "field_rank": 1,
+        "paper_id": "2609.38426",
+        "title": "LoopVL: Recurrent Visual Intelligence",
+        "heat_score": 60.5,
+        "field_rank": 5,
         "badges": [
           "Hot",
           "Rising"
         ]
       },
       {
-        "paper_id": "2609.09300",
-        "title": "Video-MOPD: Multi-Teacher On-Policy Distillation for Video Understanding",
+        "paper_id": "2609.38597",
+        "title": "PixelUMM: Encoder-Free Unified Image and Video Understanding and Generation",
         "heat_score": 60.5,
-        "field_rank": 5,
+        "field_rank": 7,
+        "badges": [
+          "Hot",
+          "Rising"
+        ]
+      },
+      {
+        "paper_id": "2609.26924",
+        "title": "nnFoundation: 3D Foundation Models for Radiology",
+        "heat_score": 60.5,
+        "field_rank": 6,
         "badges": [
           "Hot",
           "Rising"
@@ -617,19 +623,38 @@
         ]
       },
       {
-        "paper_id": "2610.20693",
-        "title": "Orbia: Do Generated Videos Form a Consistent 3D World?",
-        "heat_score": 57.93,
-        "field_rank": 6,
+        "paper_id": "2609.03302",
+        "title": "Tensor-based Brain Surface Modeling and Analysis",
+        "heat_score": 60.5,
+        "field_rank": 3,
+        "badges": [
+          "Hot",
+          "Rising"
+        ]
+      },
+      {
+        "paper_id": "2611.15025",
+        "title": "Federated Class Incremental Learning: A Pseudo Feature Based Approach Without Exemplars",
+        "heat_score": 59.43,
+        "field_rank": 8,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2610.20794",
-        "title": "Blame Errant Words, Not the Canvas: Defect-Aware Spatial Credit Assignment for Visual Text Generation",
-        "heat_score": 57.93,
-        "field_rank": 7,
+        "paper_id": "2609.21371",
+        "title": "RobotEQ-Video: A Video-Centric Benchmark for Social Proactive Intelligence with World-State Taxonomy",
+        "heat_score": 59.21,
+        "field_rank": 9,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2609.03158",
+        "title": "Who Speaks for the Pruned? Visual Token Pruning as Coverage Optimization",
+        "heat_score": 59.21,
+        "field_rank": 10,
         "badges": [
           "Hot"
         ]
@@ -638,16 +663,7 @@
         "paper_id": "2610.14351",
         "title": "Learning Transferable World-Action Models from Task-Paired Human Videos",
         "heat_score": 57.93,
-        "field_rank": 8,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2610.21095",
-        "title": "Can World and Action Modeling Benefit Each Other under Unified Causal Training?",
-        "heat_score": 56.64,
-        "field_rank": 9,
+        "field_rank": 11,
         "badges": [
           "Hot"
         ]
@@ -656,25 +672,16 @@
         "paper_id": "2610.00024",
         "title": "Encoded but Disconnected: Decomposing Vision-Language Model Failures under a Patching Null",
         "heat_score": 56.64,
-        "field_rank": 10,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2609.20962",
-        "title": "MemeTAG: Keyword-Driven Meme Classification through Tag Embedding Reconstruction",
-        "heat_score": 56.64,
-        "field_rank": 11,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2609.09394",
-        "title": "OmniPoint: Universal Monocular Metric Pointcloud from Any Camera",
-        "heat_score": 56.64,
         "field_rank": 12,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2609.38487",
+        "title": "Multidimensional Observer Model and Perceptual Dimensions of Human Image Quality Assessment",
+        "heat_score": 56.64,
+        "field_rank": 13,
         "badges": [
           "Hot"
         ]
@@ -683,32 +690,23 @@
         "paper_id": "2609.05594",
         "title": "SceneMosaic: Efficient and Diverse Simulation-Ready Scene Generation via Hybrid Agentic Layout Evolution",
         "heat_score": 56.64,
-        "field_rank": 13,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2611.05559",
-        "title": "How Finely Can Vision-Language Models See Biology? Bio-VQA: A Benchmark for Taxonomic, Morphological, Spatial and Individual Reasoning",
-        "heat_score": 55.57,
         "field_rank": 14,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2611.00049",
-        "title": "Background Bias Assessment and Mitigation in Plant Disease Detection Using EfficientNet-B0 with Image Processing",
-        "heat_score": 55.57,
+        "paper_id": "2609.03384",
+        "title": "FoRIS: Progressive Foreground Refinement for Training-Free In-Context Segmentation",
+        "heat_score": 56.64,
         "field_rank": 15,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2611.01125",
-        "title": "What Does a Safety Label Measure? Auditing Situational-Safety Benchmarks for Multimodal LLMs",
+        "paper_id": "2611.15079",
+        "title": "SAVE: Less is More in Agentic Video Reasoning",
         "heat_score": 55.57,
         "field_rank": 16,
         "badges": [
@@ -716,8 +714,8 @@
         ]
       },
       {
-        "paper_id": "2609.31714",
-        "title": "OmniFysics-Captioner Technical Report: Grounding Omni-Modal Understanding in the Physical World for Better Captioning",
+        "paper_id": "2610.40949",
+        "title": "AVID: A Weakly Aligned RGB-Infrared Dataset and Perturbation Benchmark for Tiny Aerial Targets",
         "heat_score": 55.36,
         "field_rank": 17,
         "badges": [
@@ -725,8 +723,8 @@
         ]
       },
       {
-        "paper_id": "2609.30609",
-        "title": "MVAgent: Multi-Agent Video Generation via Consistent Condition Construction and Shot-Level Policy Optimization",
+        "paper_id": "2609.38413",
+        "title": "VidHarness: Evolving Agent Harnesses for Cost-Efficient Long Video Understanding",
         "heat_score": 55.36,
         "field_rank": 18,
         "badges": [
@@ -734,8 +732,8 @@
         ]
       },
       {
-        "paper_id": "2609.21018",
-        "title": "MAGIC: Marginal-Guided Compression with Optimal Transport for Efficient Visual Document Retrieval",
+        "paper_id": "2609.38466",
+        "title": "PAMI: Part Anchored Motion for Text to Human-Object Interaction Generation",
         "heat_score": 55.36,
         "field_rank": 19,
         "badges": [
@@ -743,8 +741,8 @@
         ]
       },
       {
-        "paper_id": "2609.09187",
-        "title": "AgenticGen: Reward-Guided Agentic Video Generation for Advertising",
+        "paper_id": "2609.38519",
+        "title": "GazeFlow: From Human Gaze Behavior to Generative Egocentric Gaze Prediction",
         "heat_score": 55.36,
         "field_rank": 20,
         "badges": [
@@ -754,8 +752,18 @@
     ],
     "cs.NE": [
       {
-        "paper_id": "2412.20018",
-        "title": "How Biological Synapses Self-Assemble Gradient Learning",
+        "paper_id": "2507.09747",
+        "title": "BrainFLORA: Uncovering Brain Concept Representation via Multimodal Neural Embeddings",
+        "heat_score": 62.0,
+        "field_rank": 1,
+        "badges": [
+          "Hot",
+          "Rising"
+        ]
+      },
+      {
+        "paper_id": "2510.27434",
+        "title": "Exploiting heterogeneous delays for efficient computation in low-bit neural networks",
         "heat_score": 60.5,
         "field_rank": 2,
         "badges": [
@@ -764,20 +772,10 @@
         ]
       },
       {
-        "paper_id": "2610.03282",
-        "title": "The Investment Acceleration Principle Revisited by means of a Neural Network",
+        "paper_id": "2412.20018",
+        "title": "How Biological Synapses Self-Assemble Gradient Learning",
         "heat_score": 60.5,
         "field_rank": 3,
-        "badges": [
-          "Hot",
-          "Rising"
-        ]
-      },
-      {
-        "paper_id": "2609.12756",
-        "title": "MAAPO:an innovative membrane algorithm based on artificial protozoa optimizer for multilevel threshold image segmentation",
-        "heat_score": 60.5,
-        "field_rank": 1,
         "badges": [
           "Hot",
           "Rising"
@@ -793,10 +791,28 @@
         ]
       },
       {
+        "paper_id": "2601.15738",
+        "title": "EvoDR: Evolving Dispatching Rules via Large Language Model for Dynamic Flexible Assembly Flow Shop Scheduling",
+        "heat_score": 55.57,
+        "field_rank": 5,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2402.04012",
+        "title": "On Orthogonal Recurrent Neural Networks Quantization",
+        "heat_score": 55.36,
+        "field_rank": 6,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
         "paper_id": "2610.29205",
         "title": "Reconstruction differences rival individual differences in the fly compass connectome and break trained circuit models",
         "heat_score": 55.36,
-        "field_rank": 5,
+        "field_rank": 7,
         "badges": [
           "Hot"
         ]
@@ -805,32 +821,14 @@
         "paper_id": "2610.09699",
         "title": "The Modular CMA-ES: A Framework for Modern Evolution Strategies",
         "heat_score": 55.36,
-        "field_rank": 6,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2609.10276",
-        "title": "Structural Fusion of Bayesian Networks with Limited Treewidth Using Genetic Algorithms",
-        "heat_score": 55.36,
-        "field_rank": 7,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2509.21342",
-        "title": "SGNNBench: A Holistic Evaluation of Spiking Graph Neural Network on Large-scale Graphs",
-        "heat_score": 54.29,
         "field_rank": 8,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2601.15598",
-        "title": "Ternary Spiking Neural Networks Enhanced by Complemented Neurons and Membrane Potential Aggregation",
+        "paper_id": "2603.08493",
+        "title": "Pareto-Optimal Anytime Algorithms via Bayesian Racing",
         "heat_score": 54.29,
         "field_rank": 9,
         "badges": [
@@ -838,8 +836,8 @@
         ]
       },
       {
-        "paper_id": "2611.01213",
-        "title": "Is Newborn Wiring Special? Separating Wiring from Weight Placement in Connectome Reservoirs",
+        "paper_id": "2508.20122",
+        "title": "Spatio-Temporal Pruning for Compressed Spiking Large Language Models",
         "heat_score": 54.29,
         "field_rank": 10,
         "badges": [
@@ -847,10 +845,10 @@
         ]
       },
       {
-        "paper_id": "2508.20122",
-        "title": "Spatio-Temporal Pruning for Compressed Spiking Large Language Models",
+        "paper_id": "2509.21342",
+        "title": "SGNNBench: A Holistic Evaluation of Spiking Graph Neural Network on Large-scale Graphs",
         "heat_score": 53.0,
-        "field_rank": 14,
+        "field_rank": 13,
         "badges": [
           "Hot"
         ]
@@ -868,7 +866,7 @@
         "paper_id": "2611.31306",
         "title": "Set-based comprehensive learning and particle swarm optimization with memory for discrete optimization problem",
         "heat_score": 53.0,
-        "field_rank": 15,
+        "field_rank": 14,
         "badges": [
           "Hot"
         ]
@@ -883,6 +881,15 @@
         ]
       },
       {
+        "paper_id": "2601.15598",
+        "title": "Ternary Spiking Neural Networks Enhanced by Complemented Neurons and Membrane Potential Aggregation",
+        "heat_score": 53.0,
+        "field_rank": 15,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
         "paper_id": "2512.04992",
         "title": "Evolutionary Architecture Search through Grammar-Based Sequence Alignment",
         "heat_score": 53.0,
@@ -892,28 +899,10 @@
         ]
       },
       {
-        "paper_id": "2601.15738",
-        "title": "EvoDR: Evolving Dispatching Rules via Large Language Model for Dynamic Flexible Assembly Flow Shop Scheduling",
+        "paper_id": "2611.01213",
+        "title": "Is Newborn Wiring Special? Separating Wiring from Weight Placement in Connectome Reservoirs",
         "heat_score": 53.0,
-        "field_rank": 13,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2510.27434",
-        "title": "Exploiting heterogeneous delays for efficient computation in low-bit neural networks",
-        "heat_score": 51.5,
         "field_rank": 17,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2402.04012",
-        "title": "On Orthogonal Recurrent Neural Networks Quantization",
-        "heat_score": 51.5,
-        "field_rank": 19,
         "badges": [
           "Hot"
         ]
@@ -922,7 +911,7 @@
         "paper_id": "2106.03580",
         "title": "One-shot learning of paired association navigation with biologically plausible schemas",
         "heat_score": 51.5,
-        "field_rank": 20,
+        "field_rank": 21,
         "badges": [
           "Hot"
         ]
@@ -931,7 +920,16 @@
         "paper_id": "2509.10562",
         "title": "Predator-Prey Model: Driven Hunt for Accelerated Grokking",
         "heat_score": 51.5,
-        "field_rank": 21,
+        "field_rank": 22,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2610.03282",
+        "title": "The Investment Acceleration Principle Revisited by means of a Neural Network",
+        "heat_score": 51.5,
+        "field_rank": 19,
         "badges": [
           "Hot"
         ]
@@ -941,10 +939,11 @@
       {
         "paper_id": "2505.10080",
         "title": "Role of scrambling and noise in temporal information processing with quantum systems",
-        "heat_score": 51.5,
+        "heat_score": 60.5,
         "field_rank": 1,
         "badges": [
-          "Hot"
+          "Hot",
+          "Rising"
         ]
       },
       {
@@ -957,38 +956,31 @@
         ]
       },
       {
-        "paper_id": "2609.31066",
-        "title": "Modeling quantum neural network gradient with reinforcement learning",
+        "paper_id": "2609.39302",
+        "title": "SQD-Agent: LLM-driven agentic framework for Quantum Chemistry workflows",
         "heat_score": 32.79,
         "field_rank": 3,
-        "badges": []
-      },
-      {
-        "paper_id": "2609.23180",
-        "title": "Adaptive Differential Evolution and Multistart Search for Noisy QAOA Optimization",
-        "heat_score": 32.79,
-        "field_rank": 4,
         "badges": []
       },
       {
         "paper_id": "2610.05524",
         "title": "Optimization Geometry of QAOA and Variational Quantum Algorithms",
         "heat_score": 31.5,
+        "field_rank": 4,
+        "badges": []
+      },
+      {
+        "paper_id": "2609.31066",
+        "title": "Modeling quantum neural network gradient with reinforcement learning",
+        "heat_score": 31.5,
         "field_rank": 5,
         "badges": []
       },
       {
-        "paper_id": "2609.39302",
-        "title": "SQD-Agent: LLM-driven agentic framework for Quantum Chemistry workflows",
+        "paper_id": "2609.23180",
+        "title": "Adaptive Differential Evolution and Multistart Search for Noisy QAOA Optimization",
         "heat_score": 31.5,
         "field_rank": 6,
-        "badges": []
-      },
-      {
-        "paper_id": "2611.25880",
-        "title": "Evolving Decoding Algorithms for Quantum Error Correction",
-        "heat_score": 14.29,
-        "field_rank": 7,
         "badges": []
       },
       {
@@ -1003,6 +995,13 @@
         "title": "Geometry, masking and selection in Differential Evolution and SOMA on quantum state manifolds",
         "heat_score": 13.0,
         "field_rank": 9,
+        "badges": []
+      },
+      {
+        "paper_id": "2611.25880",
+        "title": "Evolving Decoding Algorithms for Quantum Error Correction",
+        "heat_score": 13.0,
+        "field_rank": 7,
         "badges": []
       },
       {
@@ -1045,8 +1044,18 @@
     ],
     "cs.MA": [
       {
-        "paper_id": "2609.04280",
-        "title": "EVOHARNESSBENCH: Can Your Agents Keep Pace with an Evolving Harness?",
+        "paper_id": "2209.14128",
+        "title": "Generalizing Liquid Democracy to multi-agent delegation: A Voting Weight Measure and Equilibrium Analysis",
+        "heat_score": 60.5,
+        "field_rank": 3,
+        "badges": [
+          "Hot",
+          "Rising"
+        ]
+      },
+      {
+        "paper_id": "2609.27573",
+        "title": "Agent-Based Modeling of Systems of Systems",
         "heat_score": 60.5,
         "field_rank": 1,
         "badges": [
@@ -1055,10 +1064,20 @@
         ]
       },
       {
-        "paper_id": "2602.19326",
-        "title": "City Editing: Hierarchical Agentic Execution for Dependency-Aware Urban Geospatial Modification",
-        "heat_score": 59.21,
+        "paper_id": "2609.04280",
+        "title": "EVOHARNESSBENCH: Can Your Agents Keep Pace with an Evolving Harness?",
+        "heat_score": 60.5,
         "field_rank": 2,
+        "badges": [
+          "Hot",
+          "Rising"
+        ]
+      },
+      {
+        "paper_id": "2610.32190",
+        "title": "Markets of Minds: A 51-Billion-State Economy of Intelligence",
+        "heat_score": 57.93,
+        "field_rank": 4,
         "badges": [
           "Hot"
         ]
@@ -1067,43 +1086,52 @@
         "paper_id": "2603.29632",
         "title": "An Empirical Study of Multi-Agent Collaboration for Automated Research",
         "heat_score": 56.86,
-        "field_rank": 3,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2609.26863",
-        "title": "SkillApt: Learning When to Activate Agent Skills from Counterfactual Evidence",
-        "heat_score": 56.64,
-        "field_rank": 4,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2611.01870",
-        "title": "Automated Stateful Specialization for Adaptive Agent Systems",
-        "heat_score": 55.57,
         "field_rank": 5,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2609.31590",
-        "title": "AgentWorld: Benchmarking Long-Horizon Collaboration of Multi-agent LLMs",
-        "heat_score": 55.36,
+        "paper_id": "2504.21164",
+        "title": "Learning Large-Scale Competitive Team Behaviors with Mean-Field Interactions",
+        "heat_score": 56.64,
         "field_rank": 6,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2609.09219",
-        "title": "Scores Alone Do Not Prove Discovery: The Discovery Certification Protocol for Auditing AI Research Agents",
-        "heat_score": 55.36,
+        "paper_id": "2408.13630",
+        "title": "DeepVoting: Learning and Improving Voting Rules with Fine-Tuning",
+        "heat_score": 55.57,
         "field_rank": 7,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2611.07374",
+        "title": "Design of Multi-UAV Cooperative Deep Semantic Autoencoders for Communication Networks",
+        "heat_score": 55.57,
+        "field_rank": 8,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2609.27535",
+        "title": "KITE: Scaling Jev Population Experiments with Sparse Flagship Calibration",
+        "heat_score": 55.36,
+        "field_rank": 9,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2603.27771",
+        "title": "Emergent Risks in Generative Multi-Agent Systems",
+        "heat_score": 55.36,
+        "field_rank": 10,
         "badges": [
           "Hot"
         ]
@@ -1112,41 +1140,14 @@
         "paper_id": "2609.06500",
         "title": "CAPMAS: Capability-Based Delegation of Privileges in Multi-Agent Systems",
         "heat_score": 55.36,
-        "field_rank": 8,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2611.12412",
-        "title": "Unprompted coordination through shared memory in LLM agents: a locked two-implementation replication and extension",
-        "heat_score": 54.29,
-        "field_rank": 9,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2611.08615",
-        "title": "s$^3$: Simple Scaling of Swarms via Cooperative Multi-agent RL",
-        "heat_score": 54.29,
-        "field_rank": 10,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2611.05758",
-        "title": "Mechanical Engineering Skills: An Open Library of Agent Skills for Design, Analysis and Manufacturing",
-        "heat_score": 54.29,
         "field_rank": 11,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2611.01441",
-        "title": "Renormalized Cellular Intelligence: When Does Model Reduction Preserve Collective Capability?",
+        "paper_id": "2611.41212",
+        "title": "Diary matching and the spatial distribution of synthetic travel demand: behavioural representation learning within eqasim",
         "heat_score": 54.29,
         "field_rank": 12,
         "badges": [
@@ -1154,19 +1155,37 @@
         ]
       },
       {
-        "paper_id": "2408.13630",
-        "title": "DeepVoting: Learning and Improving Voting Rules with Fine-Tuning",
-        "heat_score": 53.0,
+        "paper_id": "2603.11884",
+        "title": "The price of decentralization in managing engineering systems through multi-agent reinforcement learning",
+        "heat_score": 54.29,
+        "field_rank": 13,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2611.19344",
+        "title": "Delay-Aware Reinforcement Learning for O-RAN Control under Stochastic Reward Feedback",
+        "heat_score": 54.29,
+        "field_rank": 14,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2611.21259",
+        "title": "Evaluating Authorization and Trust Boundaries in Agentic Orchestration Frameworks",
+        "heat_score": 54.29,
         "field_rank": 15,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2603.11884",
-        "title": "The price of decentralization in managing engineering systems through multi-agent reinforcement learning",
-        "heat_score": 53.0,
-        "field_rank": 19,
+        "paper_id": "2509.09906",
+        "title": "Towards using Large Language Models for Risk Negotiation and Consensus-building in One Health contexts",
+        "heat_score": 54.29,
+        "field_rank": 16,
         "badges": [
           "Hot"
         ]
@@ -1175,7 +1194,7 @@
         "paper_id": "2611.23496",
         "title": "Encapsulating Reactive Behaviour in Goal-based Plans for Programming BDI Agents",
         "heat_score": 53.0,
-        "field_rank": 16,
+        "field_rank": 19,
         "badges": [
           "Hot"
         ]
@@ -1184,7 +1203,7 @@
         "paper_id": "2501.07744",
         "title": "CBS with Continuous-Time Revisit",
         "heat_score": 53.0,
-        "field_rank": 14,
+        "field_rank": 18,
         "badges": [
           "Hot"
         ]
@@ -1193,7 +1212,7 @@
         "paper_id": "2503.01935",
         "title": "MultiAgentBench: Evaluating the Collaboration and Competition of LLM agents",
         "heat_score": 53.0,
-        "field_rank": 13,
+        "field_rank": 17,
         "badges": [
           "Hot"
         ]
@@ -1202,25 +1221,7 @@
         "paper_id": "2504.21579",
         "title": "Uncertainty, bias and the institution bootstrapping problem",
         "heat_score": 53.0,
-        "field_rank": 17,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2611.19344",
-        "title": "Delay-Aware Reinforcement Learning for O-RAN Control under Stochastic Reward Feedback",
-        "heat_score": 53.0,
         "field_rank": 20,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2509.09906",
-        "title": "Towards using Large Language Models for Risk Negotiation and Consensus-building in One Health contexts",
-        "heat_score": 53.0,
-        "field_rank": 21,
         "badges": [
           "Hot"
         ]
@@ -1238,10 +1239,19 @@
         ]
       },
       {
+        "paper_id": "2610.29300",
+        "title": "When Are We Near Nash? Certifying Solutions in General-Sum Games",
+        "heat_score": 54.07,
+        "field_rank": 2,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
         "paper_id": "2610.34625",
         "title": "Online Fair Division with Frequency Predictions",
         "heat_score": 51.5,
-        "field_rank": 2,
+        "field_rank": 3,
         "badges": [
           "Hot"
         ]
@@ -1250,15 +1260,6 @@
         "paper_id": "2610.19690",
         "title": "PPAD-Completeness of Contiguous Envy-Free Cake Cutting with Additive Valuations",
         "heat_score": 51.5,
-        "field_rank": 3,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2210.03852",
-        "title": "Stackelberg POMDP: Learning to Lead via Reinforcement Learning",
-        "heat_score": 38.02,
         "field_rank": 4,
         "badges": [
           "Hot"
@@ -1267,16 +1268,16 @@
       {
         "paper_id": "2610.40835",
         "title": "How a group that cannot communicate knows itself by its enemy",
-        "heat_score": 36.74,
+        "heat_score": 38.02,
         "field_rank": 5,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2610.29300",
-        "title": "When Are We Near Nash? Certifying Solutions in General-Sum Games",
-        "heat_score": 36.74,
+        "paper_id": "2609.27639",
+        "title": "Agent-based Modeling: Equilibrium, Echo Chambers, and Efficiency in Hybrid Coevolutionary Opinion Games",
+        "heat_score": 38.02,
         "field_rank": 6,
         "badges": []
       },
@@ -1295,8 +1296,8 @@
         "badges": []
       },
       {
-        "paper_id": "2609.27639",
-        "title": "Agent-based Modeling: Equilibrium, Echo Chambers, and Efficiency in Hybrid Coevolutionary Opinion Games",
+        "paper_id": "2210.03852",
+        "title": "Stackelberg POMDP: Learning to Lead via Reinforcement Learning",
         "heat_score": 36.74,
         "field_rank": 9,
         "badges": []
@@ -1383,7 +1384,7 @@
       {
         "paper_id": "2609.29143",
         "title": "AI-Moderated Interviews for Market Research and Digital Twins Calibration",
-        "heat_score": 52.79,
+        "heat_score": 51.5,
         "field_rank": 1,
         "badges": [
           "Hot"
@@ -1392,7 +1393,7 @@
       {
         "paper_id": "2609.29819",
         "title": "Fair Feed Ranking for Participatory Budgeting",
-        "heat_score": 52.79,
+        "heat_score": 51.5,
         "field_rank": 2,
         "badges": [
           "Hot"
@@ -1471,10 +1472,19 @@
     ],
     "eess.SY": [
       {
+        "paper_id": "2609.09384",
+        "title": "Networked Admissibility-Preserving Control for Directed Safe Coordination",
+        "heat_score": 57.93,
+        "field_rank": 1,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
         "paper_id": "2509.13793",
         "title": "Circuit realization and hardware linearization of monotone operator equilibrium networks",
         "heat_score": 56.64,
-        "field_rank": 1,
+        "field_rank": 2,
         "badges": [
           "Hot"
         ]
@@ -1482,8 +1492,8 @@
       {
         "paper_id": "2611.26412",
         "title": "How to Effectively Manage the Energy in Residential Systems: Development and Comparison of Methods",
-        "heat_score": 54.29,
-        "field_rank": 2,
+        "heat_score": 53.0,
+        "field_rank": 3,
         "badges": [
           "Hot"
         ]
@@ -1492,15 +1502,6 @@
         "paper_id": "2611.23415",
         "title": "Verifiably Safe Decentralized Control via Event-Triggered Topology Switching",
         "heat_score": 53.0,
-        "field_rank": 3,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2609.09384",
-        "title": "Networked Admissibility-Preserving Control for Directed Safe Coordination",
-        "heat_score": 51.5,
         "field_rank": 4,
         "badges": []
       },
@@ -1619,19 +1620,29 @@
     ],
     "cs.CR": [
       {
-        "paper_id": "2610.10608",
-        "title": "From Investigation Failures to Reliable SOC Agents: Understanding and Improving LLM-Based Alert Triage",
-        "heat_score": 56.64,
+        "paper_id": "2609.21081",
+        "title": "Loopjacking: Hijacking Human-in-the-Loop Approval",
+        "heat_score": 60.5,
         "field_rank": 1,
+        "badges": [
+          "Hot",
+          "Rising"
+        ]
+      },
+      {
+        "paper_id": "2609.03376",
+        "title": "Spruce: Scalable Private Outsourced Retrieval Using Compact Embeddings",
+        "heat_score": 56.64,
+        "field_rank": 2,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2611.06498",
-        "title": "Signed but Steerable: Measuring and Closing the Text-Vector Integrity Gap in Offline Retrieval-Augmented Generation",
-        "heat_score": 55.57,
-        "field_rank": 2,
+        "paper_id": "2611.08325",
+        "title": "Decision Models as Retrieval Gates Against Injection and Pollution",
+        "heat_score": 54.29,
+        "field_rank": 3,
         "badges": [
           "Hot"
         ]
@@ -1640,25 +1651,25 @@
         "paper_id": "2505.13895",
         "title": "VulCPE: Context-Aware Cybersecurity Vulnerability Retrieval and Management",
         "heat_score": 53.0,
-        "field_rank": 3,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2611.08325",
-        "title": "Decision Models as Retrieval Gates Against Injection and Pollution",
-        "heat_score": 53.0,
         "field_rank": 4,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2609.21081",
-        "title": "Loopjacking: Hijacking Human-in-the-Loop Approval",
-        "heat_score": 51.5,
+        "paper_id": "2611.06498",
+        "title": "Signed but Steerable: Measuring and Closing the Text-Vector Integrity Gap in Offline Retrieval-Augmented Generation",
+        "heat_score": 53.0,
         "field_rank": 5,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2610.10608",
+        "title": "From Investigation Failures to Reliable SOC Agents: Understanding and Improving LLM-Based Alert Triage",
+        "heat_score": 51.5,
+        "field_rank": 6,
         "badges": [
           "Hot"
         ]
@@ -1667,7 +1678,7 @@
         "paper_id": "2609.19705",
         "title": "SoK: Trading Agents or Market Crashers? Dissecting Robustness and Security Failures in Academic Financial LLM Trading Schemes",
         "heat_score": 51.5,
-        "field_rank": 6,
+        "field_rank": 7,
         "badges": [
           "Hot"
         ]
@@ -1676,21 +1687,12 @@
         "paper_id": "2609.20211",
         "title": "Silence Is Endorsement: Verification-Status Laundering in LLM Agent Pipelines",
         "heat_score": 51.5,
-        "field_rank": 7,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2609.03376",
-        "title": "Spruce: Scalable Private Outsourced Retrieval Using Compact Embeddings",
-        "heat_score": 51.5,
         "field_rank": 8,
         "badges": []
       },
       {
-        "paper_id": "2609.22949",
-        "title": "Beyond Single-Model Injection: A Threat Model and Defense Architecture for Prompt Injection in Multi-Agent Systems",
+        "paper_id": "2609.27367",
+        "title": "Seal, Then Sample: Sampled Layerwise Proofs for Verifiable LLM Inference from GPT-2 to 70B",
         "heat_score": 41.38,
         "field_rank": 9,
         "badges": []
@@ -1710,64 +1712,64 @@
         "badges": []
       },
       {
-        "paper_id": "2609.27367",
-        "title": "Seal, Then Sample: Sampled Layerwise Proofs for Verifiable LLM Inference from GPT-2 to 70B",
+        "paper_id": "2609.22949",
+        "title": "Beyond Single-Model Injection: A Threat Model and Defense Architecture for Prompt Injection in Multi-Agent Systems",
         "heat_score": 38.8,
         "field_rank": 12,
         "badges": []
       },
       {
-        "paper_id": "2610.06898",
-        "title": "DIBench: Benchmarking Decision Integrity of GUI-based Mobile Agents Under Deceptive Injections",
+        "paper_id": "2610.31974",
+        "title": "Agentic AI Defense: Decode-Time Provenance Binding for MCP",
         "heat_score": 30.01,
         "field_rank": 13,
         "badges": []
       },
       {
-        "paper_id": "2610.02349",
-        "title": "MIRROR: Multipath Quorum Integrity for LLM Multi-Agent Communication",
+        "paper_id": "2609.37468",
+        "title": "Backdoor in the Loop: Compromising Agentic Search via Malicious Retrievers",
         "heat_score": 30.01,
         "field_rank": 14,
-        "badges": []
-      },
-      {
-        "paper_id": "2609.38270",
-        "title": "VirusCascade: Hijacking Collaborative Reflection in LLM-Powered Recommender Agents",
-        "heat_score": 30.01,
-        "field_rank": 15,
-        "badges": []
-      },
-      {
-        "paper_id": "2609.28900",
-        "title": "Codetta: High-Capacity, Keyless, and Undetectable Multi-Agent Collusion",
-        "heat_score": 30.01,
-        "field_rank": 16,
         "badges": []
       },
       {
         "paper_id": "2609.06140",
         "title": "Counter-Swarm Doctrine: Containing Coordinated Agent Intrusions",
         "heat_score": 30.01,
-        "field_rank": 17,
+        "field_rank": 15,
         "badges": []
       },
       {
         "paper_id": "2610.33411",
         "title": "Agent-to-Agent Synthetic Social Engineering on the Web",
         "heat_score": 28.73,
-        "field_rank": 18,
+        "field_rank": 16,
         "badges": []
       },
       {
         "paper_id": "2610.33450",
         "title": "Secure and Functional Code Generation with Self-Evaluation",
         "heat_score": 28.73,
+        "field_rank": 17,
+        "badges": []
+      },
+      {
+        "paper_id": "2610.06898",
+        "title": "DIBench: Benchmarking Decision Integrity of GUI-based Mobile Agents Under Deceptive Injections",
+        "heat_score": 28.73,
+        "field_rank": 18,
+        "badges": []
+      },
+      {
+        "paper_id": "2610.02349",
+        "title": "MIRROR: Multipath Quorum Integrity for LLM Multi-Agent Communication",
+        "heat_score": 28.73,
         "field_rank": 19,
         "badges": []
       },
       {
-        "paper_id": "2610.31974",
-        "title": "Agentic AI Defense: Decode-Time Provenance Binding for MCP",
+        "paper_id": "2609.38270",
+        "title": "VirusCascade: Hijacking Collaborative Reflection in LLM-Powered Recommender Agents",
         "heat_score": 28.73,
         "field_rank": 20,
         "badges": []
@@ -1775,18 +1777,8 @@
     ],
     "cs.IR": [
       {
-        "paper_id": "2603.29519",
-        "title": "Beyond Dimensionality: Domain Shift and Catastrophic Forgetting in Single- vs. Multi-Vector Retrieval",
-        "heat_score": 62.0,
-        "field_rank": 3,
-        "badges": [
-          "Hot",
-          "Rising"
-        ]
-      },
-      {
-        "paper_id": "2611.11278",
-        "title": "An Adaptive, Context-Aware, and Stacked Attention Network-Based Recommendation System to Capture Users' Temporal Preference",
+        "paper_id": "2603.02999",
+        "title": "OneRanker: Unified Generation and Ranking with One Model in Industrial Advertising Recommendation",
         "heat_score": 62.0,
         "field_rank": 1,
         "badges": [
@@ -1795,18 +1787,37 @@
         ]
       },
       {
-        "paper_id": "2611.02019",
-        "title": "Multi-criteria Rating and Review based Recommendation Model",
-        "heat_score": 62.0,
+        "paper_id": "2611.40864",
+        "title": "Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck",
+        "heat_score": 60.71,
         "field_rank": 2,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2507.23267",
+        "title": "Your Spending Needs Attention: Modeling Financial Habits with Transformers",
+        "heat_score": 60.5,
+        "field_rank": 6,
         "badges": [
           "Hot",
           "Rising"
         ]
       },
       {
-        "paper_id": "2409.19979",
-        "title": "Enhancing High-order Interaction Awareness in LLM-based Recommender Model",
+        "paper_id": "2412.13844",
+        "title": "CRM: Retrieval Model with Controllable Condition",
+        "heat_score": 60.5,
+        "field_rank": 7,
+        "badges": [
+          "Hot",
+          "Rising"
+        ]
+      },
+      {
+        "paper_id": "2501.03598",
+        "title": "RecKG: Knowledge Graph for Recommender Systems",
         "heat_score": 60.5,
         "field_rank": 4,
         "badges": [
@@ -1825,47 +1836,36 @@
         ]
       },
       {
-        "paper_id": "2509.11080",
-        "title": "Membership Inference Attacks on Recommender System: A Survey",
+        "paper_id": "2302.03525",
+        "title": "Multi-Task Deep Recommender Systems: A Survey",
         "heat_score": 60.5,
+        "field_rank": 3,
+        "badges": [
+          "Hot",
+          "Rising"
+        ]
+      },
+      {
+        "paper_id": "2602.11664",
+        "title": "IntTravel: A Real-World Dataset and Generative Framework for Integrated Multi-Task Travel Recommendation",
+        "heat_score": 59.21,
         "field_rank": 8,
         "badges": [
-          "Hot",
-          "Rising"
+          "Hot"
         ]
       },
       {
-        "paper_id": "2603.18516",
-        "title": "Total Recall QA: A Verifiable Evaluation Suite for Deep Research Agents",
-        "heat_score": 60.5,
-        "field_rank": 6,
-        "badges": [
-          "Hot",
-          "Rising"
-        ]
-      },
-      {
-        "paper_id": "2502.08346",
-        "title": "Graph Foundation Models for Recommendation: A Comprehensive Survey",
-        "heat_score": 60.5,
-        "field_rank": 7,
-        "badges": [
-          "Hot",
-          "Rising"
-        ]
-      },
-      {
-        "paper_id": "2601.22694",
-        "title": "Semantic Tokens Beat IDs in Large Ranking Models: A Scaling Law Perspective",
-        "heat_score": 59.43,
+        "paper_id": "2508.15304",
+        "title": "MLLMRec: A Preference Reasoning Paradigm with Graph Refinement for Multimodal Recommendation",
+        "heat_score": 59.21,
         "field_rank": 9,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2610.00587",
-        "title": "Comparison of Common Crawl News &amp; GDELT",
+        "paper_id": "2601.18570",
+        "title": "Dynamic Feature-Embedding Communication via Codebook Distillation for Federated Recommendation",
         "heat_score": 59.21,
         "field_rank": 10,
         "badges": [
@@ -1873,10 +1873,19 @@
         ]
       },
       {
-        "paper_id": "2609.04047",
-        "title": "The Dice Roll Method: A Standardized Protocol for Repeated-Query Auditing of Large Language Model Brand Recommendations",
-        "heat_score": 59.21,
+        "paper_id": "2611.20443",
+        "title": "Overview of the Plagiarism Detection Task at PAN 2026",
+        "heat_score": 58.14,
         "field_rank": 11,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2512.12084",
+        "title": "FloodSQL-Bench: A Retrieval-Augmented Benchmark for Geospatially-Grounded Text-to-SQL",
+        "heat_score": 58.14,
+        "field_rank": 12,
         "badges": [
           "Hot"
         ]
@@ -1885,25 +1894,34 @@
         "paper_id": "2609.06037",
         "title": "Visual Analysis of LLM-based Entity Resolution from Scientific Papers",
         "heat_score": 57.93,
-        "field_rank": 12,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2611.25845",
-        "title": "LINEAGE: A Benchmark for Empirical Lineage Retrieval in AI Scientific Literature",
-        "heat_score": 56.86,
         "field_rank": 13,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2508.01128",
-        "title": "When Reviews Are Scarce: Structure-Aware Review Imputation for Recommendation in Realistic Sparse Review Settings",
-        "heat_score": 56.86,
+        "paper_id": "2609.10750",
+        "title": "When Synthetic Data Hurts: On Catastrophic Forgetting in Skill Retrieval for LLM Agents",
+        "heat_score": 56.64,
         "field_rank": 14,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2609.11572",
+        "title": "TimelyRAG: Semantic-Temporal Hybrid Retrieval for Time-Critical Question Answering in Overlapping-Evolving Documents",
+        "heat_score": 56.64,
+        "field_rank": 15,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2603.24204",
+        "title": "SumRank: Aligning Summarization Models for Long-Document Listwise Reranking",
+        "heat_score": 56.64,
+        "field_rank": 16,
         "badges": [
           "Hot"
         ]
@@ -1912,32 +1930,14 @@
         "paper_id": "2609.08887",
         "title": "Q2D-Web: A Large-Scale Benchmark for Retrieval in Agentic RAG Systems",
         "heat_score": 56.64,
-        "field_rank": 15,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2511.03155",
-        "title": "Understanding the Core: Generative Temporal-Hierarchical Behavior Modeling for Recommendation",
-        "heat_score": 55.57,
-        "field_rank": 16,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2604.16387",
-        "title": "Large language models for post-publication peer review: Evidence from expert recommendations and citation indicators",
-        "heat_score": 55.57,
         "field_rank": 17,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2502.16759",
-        "title": "Can Explanations Improve Recommendations? Evidence from Prediction-Informed Explanations",
+        "paper_id": "2607.24865",
+        "title": "Tokens are All You Need: Dual-purpose Semantic IDs for Achieving LLM-Level I/O Efficiency in recommendation systems",
         "heat_score": 55.57,
         "field_rank": 18,
         "badges": [
@@ -1945,8 +1945,8 @@
         ]
       },
       {
-        "paper_id": "2611.03196",
-        "title": "Dh\\={a}r\\={a} Bench: An Evidence-Oriented Retrieval Benchmark for Indian Knowledge Systems",
+        "paper_id": "2606.28780",
+        "title": "Multimodal Graph RAG for Long-range Visually Rich Document Understanding",
         "heat_score": 55.57,
         "field_rank": 19,
         "badges": [
@@ -1954,8 +1954,8 @@
         ]
       },
       {
-        "paper_id": "2508.17715",
-        "title": "How Do LLM-Generated Texts Impact Term-Based Retrieval Models?",
+        "paper_id": "2609.38822",
+        "title": "SkillSeek: Revisiting Agent Skill Retrieval at Marketplace Scale",
         "heat_score": 55.36,
         "field_rank": 20,
         "badges": [
@@ -1965,19 +1965,10 @@
     ],
     "cs.DB": [
       {
-        "paper_id": "2609.09854",
-        "title": "When Does Low-Bit Quantization Preserve the Decisions of Vector Search?",
+        "paper_id": "2510.27141",
+        "title": "Compass: General Filtered Search across Vector and Structured Data",
         "heat_score": 56.64,
         "field_rank": 1,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2611.05690",
-        "title": "Turbocharging PiPNN for Proximity and $k$-NN Graph Building",
-        "heat_score": 55.57,
-        "field_rank": 2,
         "badges": [
           "Hot"
         ]
@@ -1986,14 +1977,23 @@
         "paper_id": "2501.08686",
         "title": "Knowledge Graph-based Retrieval-Augmented Generation for Schema Matching",
         "heat_score": 53.0,
+        "field_rank": 2,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2611.05690",
+        "title": "Turbocharging PiPNN for Proximity and $k$-NN Graph Building",
+        "heat_score": 53.0,
         "field_rank": 3,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2510.27141",
-        "title": "Compass: General Filtered Search across Vector and Structured Data",
+        "paper_id": "2609.09854",
+        "title": "When Does Low-Bit Quantization Preserve the Decisions of Vector Search?",
         "heat_score": 51.5,
         "field_rank": 4,
         "badges": [
@@ -2003,20 +2003,20 @@
       {
         "paper_id": "2611.16060",
         "title": "REWEAVE: Online Learning for Workload-Adaptive HNSW Indexes",
-        "heat_score": 38.24,
+        "heat_score": 39.52,
         "field_rank": 5,
-        "badges": []
-      },
-      {
-        "paper_id": "2609.04269",
-        "title": "Corporate-Family Resolution Is Not a String-Matching Problem: A Public Benchmark Stratified by Name Visibility",
-        "heat_score": 30.01,
-        "field_rank": 6,
         "badges": []
       },
       {
         "paper_id": "2610.05807",
         "title": "Protocol-Sensitive Evaluation of Log Anomaly Detection: Component Costs and Target-Access Sensitivity on HDFS and BGL",
+        "heat_score": 28.73,
+        "field_rank": 6,
+        "badges": []
+      },
+      {
+        "paper_id": "2609.04269",
+        "title": "Corporate-Family Resolution Is Not a String-Matching Problem: A Public Benchmark Stratified by Name Visibility",
         "heat_score": 28.73,
         "field_rank": 7,
         "badges": []
@@ -2115,21 +2115,13 @@
     ],
     "cs.IT": [
       {
-        "paper_id": "2507.17654",
-        "title": "On Function-Correcting Codes in the Lee Metric",
-        "heat_score": 20.5,
-        "field_rank": 1,
-        "badges": [
-          "Hot",
-          "Rising"
-        ]
-      },
-      {
         "paper_id": "2612.03042",
         "title": "Detection-Driven CSI-AoI Effective Capacity Maximization for ISAC Systems Using FBC",
         "heat_score": 13.0,
-        "field_rank": 2,
-        "badges": []
+        "field_rank": 1,
+        "badges": [
+          "Hot"
+        ]
       },
       {
         "paper_id": "2609.38471",
@@ -2146,6 +2138,13 @@
         "badges": []
       },
       {
+        "paper_id": "2507.17654",
+        "title": "On Function-Correcting Codes in the Lee Metric",
+        "heat_score": 11.5,
+        "field_rank": 2,
+        "badges": []
+      },
+      {
         "paper_id": "2604.10641",
         "title": "On the Capacity of Distinguishable Synthetic Identity Generation under Face Verification",
         "heat_score": 11.5,
@@ -2155,20 +2154,20 @@
     ],
     "cs.SI": [
       {
+        "paper_id": "2609.14227",
+        "title": "Enhancing Human Mobility Prediction with Spatially Aware LLM-based Multi-Agent Systems",
+        "heat_score": 56.64,
+        "field_rank": 1,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
         "paper_id": "2609.16013",
         "title": "Social Behavior Among Autonomous AI: How Large Language Models Interact in Dynamic Networks",
         "heat_score": 51.5,
         "field_rank": 2,
         "badges": []
-      },
-      {
-        "paper_id": "2609.14227",
-        "title": "Enhancing Human Mobility Prediction with Spatially Aware LLM-based Multi-Agent Systems",
-        "heat_score": 51.5,
-        "field_rank": 1,
-        "badges": [
-          "Hot"
-        ]
       },
       {
         "paper_id": "2612.03582",
@@ -2254,18 +2253,17 @@
     ],
     "q-bio.NC": [
       {
-        "paper_id": "2501.06762",
-        "title": "Improving the adaptive and continuous learning capabilities of artificial neural networks: Lessons from multi-neuromodulatory dynamics",
-        "heat_score": 60.5,
+        "paper_id": "2210.01768",
+        "title": "Disentanglement with Biological Constraints: A Theory of Functional Cell Types",
+        "heat_score": 51.5,
         "field_rank": 1,
         "badges": [
-          "Hot",
-          "Rising"
+          "Hot"
         ]
       },
       {
-        "paper_id": "2210.01768",
-        "title": "Disentanglement with Biological Constraints: A Theory of Functional Cell Types",
+        "paper_id": "2501.06762",
+        "title": "Improving the adaptive and continuous learning capabilities of artificial neural networks: Lessons from multi-neuromodulatory dynamics",
         "heat_score": 51.5,
         "field_rank": 2,
         "badges": [
@@ -2275,7 +2273,7 @@
       {
         "paper_id": "2402.16763",
         "title": "ELiSe: Efficient Learning of Sequences in Structured Recurrent Networks",
-        "heat_score": 35.36,
+        "heat_score": 31.5,
         "field_rank": 3,
         "badges": [
           "Hot"
@@ -2284,7 +2282,7 @@
       {
         "paper_id": "2610.33881",
         "title": "Sensorimotor behaviour from an untrained brain-and-nerve-cord connectome",
-        "heat_score": 27.35,
+        "heat_score": 29.92,
         "field_rank": 4,
         "badges": []
       },
@@ -2412,28 +2410,10 @@
         ]
       },
       {
-        "paper_id": "2610.03010",
-        "title": "Engineering Sustainable Agents: A Systematic Comparison of Agentic LLMs for Developer Workflows",
-        "heat_score": 52.79,
-        "field_rank": 2,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2609.29474",
-        "title": "CodeGraph: Open-Taxonomy Knowledge Graph for Source Code with Wikidata Grounding",
-        "heat_score": 52.79,
-        "field_rank": 3,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
         "paper_id": "2609.28002",
         "title": "LLM-Assisted Workflow for Structural Difference Visualization in Evolving Software Requirements",
         "heat_score": 52.79,
-        "field_rank": 4,
+        "field_rank": 2,
         "badges": [
           "Hot"
         ]
@@ -2442,112 +2422,130 @@
         "paper_id": "2609.28349",
         "title": "Entangle: Uncovering Collaboration in the GitHub Quantum Software Ecosystem",
         "heat_score": 52.79,
+        "field_rank": 3,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2609.13577",
+        "title": "Comparative Framework Analysis for Enterprise Generative AI Applications: Chatbot, Automation, and Oracle-to-PostgreSQL Migration",
+        "heat_score": 52.79,
+        "field_rank": 4,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2607.04697",
+        "title": "AI Agent Pull Requests on GitHub: Frequency, Structure, and Merge Conflict Rates",
+        "heat_score": 51.5,
         "field_rank": 5,
         "badges": [
           "Hot"
         ]
       },
       {
-        "paper_id": "2609.04270",
-        "title": "Reviewer Capability Governs Rejection Targeting, Not Repair Skill: Evidence from LLM Execute-Review-Revise Pipelines",
-        "heat_score": 52.79,
+        "paper_id": "2610.03010",
+        "title": "Engineering Sustainable Agents: A Systematic Comparison of Agentic LLMs for Developer Workflows",
+        "heat_score": 51.5,
         "field_rank": 6,
         "badges": []
       },
       {
-        "paper_id": "2607.04697",
-        "title": "AI Agent Pull Requests on GitHub: Frequency, Structure, and Merge Conflict Rates",
+        "paper_id": "2609.29474",
+        "title": "CodeGraph: Open-Taxonomy Knowledge Graph for Source Code with Wikidata Grounding",
         "heat_score": 51.5,
         "field_rank": 7,
+        "badges": []
+      },
+      {
+        "paper_id": "2609.04270",
+        "title": "Reviewer Capability Governs Rejection Targeting, Not Repair Skill: Evidence from LLM Execute-Review-Revise Pipelines",
+        "heat_score": 51.5,
+        "field_rank": 8,
+        "badges": []
+      },
+      {
+        "paper_id": "2611.14963",
+        "title": "GHA-SmellFix: Taking Action with Agentic LLMs for Detecting and Refactoring GitHub Actions Workflow Smells",
+        "heat_score": 14.29,
+        "field_rank": 9,
         "badges": []
       },
       {
         "paper_id": "2611.38064",
         "title": "SCOPE-DT: Dependency-Aware Authority Containment and Recovery for Agentic Digital Twins",
         "heat_score": 13.0,
-        "field_rank": 9,
+        "field_rank": 10,
         "badges": []
       },
       {
         "paper_id": "2611.36967",
         "title": "Which Link Should I Look At First?: Automated Link Ranking in Code Reviews",
         "heat_score": 13.0,
-        "field_rank": 10,
+        "field_rank": 11,
         "badges": []
       },
       {
         "paper_id": "2611.27090",
         "title": "Exercised, Rarely Recovered: What Public Reports Say About Recovery in 50 AI Agent Harnesses and Runtimes",
         "heat_score": 13.0,
-        "field_rank": 11,
+        "field_rank": 12,
         "badges": []
       },
       {
         "paper_id": "2611.27107",
         "title": "Omo: Giving Continuing AI-Agent Work a Place to Return To",
         "heat_score": 13.0,
-        "field_rank": 12,
+        "field_rank": 13,
         "badges": []
       },
       {
         "paper_id": "2611.23243",
         "title": "Agent-Native Applications: A New Application Paradigm",
         "heat_score": 13.0,
-        "field_rank": 13,
+        "field_rank": 14,
         "badges": []
       },
       {
         "paper_id": "2611.21618",
         "title": "The Defense Rests: A Courtroom-Inspired Multi-Agent LLM Framework for Automated Safety Case Generation",
         "heat_score": 13.0,
-        "field_rank": 14,
+        "field_rank": 15,
         "badges": []
       },
       {
         "paper_id": "2611.21957",
         "title": "Operating an Agent-Driven Dataset Factory: Discovery, Construction, and Public Release",
         "heat_score": 13.0,
-        "field_rank": 15,
+        "field_rank": 16,
         "badges": []
       },
       {
         "paper_id": "2611.21625",
         "title": "Evaluating AST-Derived Knowledge Graph Retrieval for AIOps Incident Diagnosis in Apache Kafka",
         "heat_score": 13.0,
-        "field_rank": 16,
+        "field_rank": 17,
         "badges": []
       },
       {
         "paper_id": "2611.18571",
         "title": "Loop Engineering: Version-Bound, Evidence-Gated Coordination for Production Coding Agents",
         "heat_score": 13.0,
-        "field_rank": 17,
+        "field_rank": 18,
         "badges": []
       },
       {
         "paper_id": "2611.21367",
         "title": "Premise Recovery in Software Design: What Does This Decision Rest On?",
         "heat_score": 13.0,
-        "field_rank": 18,
-        "badges": []
-      },
-      {
-        "paper_id": "2611.14963",
-        "title": "GHA-SmellFix: Taking Action with Agentic LLMs for Detecting and Refactoring GitHub Actions Workflow Smells",
-        "heat_score": 13.0,
-        "field_rank": 8,
+        "field_rank": 19,
         "badges": []
       },
       {
         "paper_id": "2611.13055",
         "title": "Beyond the Document: Compiled Context and Governed Agents for Any Work Product",
-        "heat_score": 13.0,
-        "field_rank": 19,
-        "badges": []
-      },
-      {
-        "paper_id": "2611.11040",
-        "title": "Advancements in Cloud-Native Systems: A Systematic Mapping Study of Reliability and Scalability across Cloud-Native, Edge-Native and AI-Enabled Systems",
         "heat_score": 13.0,
         "field_rank": 20,
         "badges": []
@@ -2598,7 +2596,7 @@
       {
         "paper_id": "2602.23927",
         "title": "Mixed Choice in Asynchronous Multiparty Session Types",
-        "heat_score": 56.64,
+        "heat_score": 51.5,
         "field_rank": 2,
         "badges": [
           "Hot"
@@ -2607,7 +2605,7 @@
       {
         "paper_id": "2609.02925",
         "title": "The Illusion of Independent Quorums: Epistemic Fault Domains and Correlated Cognitive Failures in Agentic Quorums",
-        "heat_score": 45.95,
+        "heat_score": 49.81,
         "field_rank": 3,
         "badges": [
           "Hot"
@@ -2616,21 +2614,21 @@
       {
         "paper_id": "2402.03653",
         "title": "Agent-Based Triangle Counting: Unlocking Truss Decomposition, Triangle Centrality, and Local Clustering Coefficient",
-        "heat_score": 38.8,
+        "heat_score": 41.38,
         "field_rank": 4,
         "badges": []
       },
       {
         "paper_id": "2509.24063",
         "title": "TeraAgent: A Distributed Agent-Based Simulation Engine for Simulating Half a Trillion Agents",
-        "heat_score": 30.01,
+        "heat_score": 28.73,
         "field_rank": 5,
         "badges": []
       },
       {
         "paper_id": "2610.03394",
         "title": "EdgeAgent: Orchestrating On-Device LLM inference for End-User Multi-Agent Systems on CPU-GPU Unified Memory Architectures",
-        "heat_score": 30.01,
+        "heat_score": 28.73,
         "field_rank": 6,
         "badges": []
       },
@@ -2754,19 +2752,10 @@
         ]
       },
       {
-        "paper_id": "2609.32253",
-        "title": "DS-VLA: A Dendritic-inspired Vision-Language-Action Model for Robust Action Control",
-        "heat_score": 54.07,
+        "paper_id": "2508.15038",
+        "title": "Decentralized Vision-Based Autonomous Aerial Wildlife Monitoring",
+        "heat_score": 57.93,
         "field_rank": 3,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2609.10400",
-        "title": "A traffic management system for large and heterogeneous vehicles in narrow industrial environments",
-        "heat_score": 54.07,
-        "field_rank": 4,
         "badges": [
           "Hot"
         ]
@@ -2774,8 +2763,8 @@
       {
         "paper_id": "2610.30108",
         "title": "Multimodal Embodied Agents: A Unified Capability-centric Perspective from Computer-Use to Robot-Use",
-        "heat_score": 51.5,
-        "field_rank": 6,
+        "heat_score": 55.36,
+        "field_rank": 4,
         "badges": [
           "Hot"
         ]
@@ -2783,6 +2772,24 @@
       {
         "paper_id": "2609.36588",
         "title": "Cooperative Multi-Agent Vision-Language-Action Models via Reinforced Fine Tuning",
+        "heat_score": 54.07,
+        "field_rank": 5,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2609.32253",
+        "title": "DS-VLA: A Dendritic-inspired Vision-Language-Action Model for Robust Action Control",
+        "heat_score": 51.5,
+        "field_rank": 6,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
+        "paper_id": "2609.10400",
+        "title": "A traffic management system for large and heterogeneous vehicles in narrow industrial environments",
         "heat_score": 51.5,
         "field_rank": 7,
         "badges": [
@@ -2790,17 +2797,8 @@
         ]
       },
       {
-        "paper_id": "2508.15038",
-        "title": "Decentralized Vision-Based Autonomous Aerial Wildlife Monitoring",
-        "heat_score": 51.5,
-        "field_rank": 5,
-        "badges": [
-          "Hot"
-        ]
-      },
-      {
-        "paper_id": "2511.02147",
-        "title": "Census-Based Population Autonomy For Distributed Robotic Teaming",
+        "paper_id": "2610.13118",
+        "title": "The value of information and the emergence of communication in evolved e-puck robots",
         "heat_score": 38.02,
         "field_rank": 8,
         "badges": [
@@ -2808,8 +2806,8 @@
         ]
       },
       {
-        "paper_id": "2610.08332",
-        "title": "SC3BF: Shifted Collision Cone Control Barrier Function for Dynamic Obstacle Avoidance",
+        "paper_id": "2610.13665",
+        "title": "Cooperative Aerial Transportation of a Payload with a Sliding Cable Attachment",
         "heat_score": 38.02,
         "field_rank": 9,
         "badges": [
@@ -2817,8 +2815,8 @@
         ]
       },
       {
-        "paper_id": "2610.02874",
-        "title": "SceneFactory-3D: Lifting 2D Traffic Scenes into 3D Physical Counterfactuals for Scalable Physically Grounded Safety Evaluation",
+        "paper_id": "2609.38527",
+        "title": "Behavioral Persistence and Incomplete Functional Transfer of Co-evolved Communication in Evolutionary Robotics",
         "heat_score": 38.02,
         "field_rank": 10,
         "badges": [
@@ -2826,71 +2824,71 @@
         ]
       },
       {
-        "paper_id": "2609.23269",
-        "title": "Latent Telepathy: Multi-Robot Communication with Self-Supervised Perceptual Latents",
+        "paper_id": "2609.38760",
+        "title": "HALO: Heterogeneous Allocation Via Localized Observations for the Vehicle Routing Problem",
         "heat_score": 38.02,
         "field_rank": 11,
+        "badges": []
+      },
+      {
+        "paper_id": "2609.37126",
+        "title": "Adversarially Robust Geometric Safety Certificates for Nonholonomic Robots Against Maneuvering Obstacles",
+        "heat_score": 38.02,
+        "field_rank": 12,
+        "badges": []
+      },
+      {
+        "paper_id": "2609.14935",
+        "title": "Exact Feasibility Certification and Optimal Responsibility Allocation for Multi-Robot CBF Safety Filters",
+        "heat_score": 38.02,
+        "field_rank": 13,
         "badges": []
       },
       {
         "paper_id": "2609.06273",
         "title": "Bundle Length Tradeoffs in Decentralized Multi-Robot Task Allocation Under Degraded Communications",
         "heat_score": 38.02,
-        "field_rank": 12,
-        "badges": []
-      },
-      {
-        "paper_id": "2610.13118",
-        "title": "The value of information and the emergence of communication in evolved e-puck robots",
-        "heat_score": 36.74,
-        "field_rank": 13,
-        "badges": []
-      },
-      {
-        "paper_id": "2610.13665",
-        "title": "Cooperative Aerial Transportation of a Payload with a Sliding Cable Attachment",
-        "heat_score": 36.74,
         "field_rank": 14,
         "badges": []
       },
       {
-        "paper_id": "2609.38527",
-        "title": "Behavioral Persistence and Incomplete Functional Transfer of Co-evolved Communication in Evolutionary Robotics",
+        "paper_id": "2511.02147",
+        "title": "Census-Based Population Autonomy For Distributed Robotic Teaming",
         "heat_score": 36.74,
         "field_rank": 15,
         "badges": []
       },
       {
-        "paper_id": "2609.38760",
-        "title": "HALO: Heterogeneous Allocation Via Localized Observations for the Vehicle Routing Problem",
+        "paper_id": "2610.08332",
+        "title": "SC3BF: Shifted Collision Cone Control Barrier Function for Dynamic Obstacle Avoidance",
         "heat_score": 36.74,
         "field_rank": 16,
         "badges": []
       },
       {
-        "paper_id": "2609.37126",
-        "title": "Adversarially Robust Geometric Safety Certificates for Nonholonomic Robots Against Maneuvering Obstacles",
+        "paper_id": "2610.02874",
+        "title": "SceneFactory-3D: Lifting 2D Traffic Scenes into 3D Physical Counterfactuals for Scalable Physically Grounded Safety Evaluation",
         "heat_score": 36.74,
         "field_rank": 17,
+        "badges": []
+      },
+      {
+        "paper_id": "2609.23269",
+        "title": "Latent Telepathy: Multi-Robot Communication with Self-Supervised Perceptual Latents",
+        "heat_score": 36.74,
+        "field_rank": 18,
         "badges": []
       },
       {
         "paper_id": "2609.16629",
         "title": "Learning to Optimize UAV Path Planning for Data Sensing in Wireless Sensor Networks",
         "heat_score": 36.74,
-        "field_rank": 18,
+        "field_rank": 19,
         "badges": []
       },
       {
         "paper_id": "2609.16346",
         "title": "Auto-HSI: Personalized human control of a robot swarm on demand by using LLMs for online automatic code generation",
-        "heat_score": 36.74,
-        "field_rank": 19,
-        "badges": []
-      },
-      {
-        "paper_id": "2609.14935",
-        "title": "Exact Feasibility Certification and Optimal Responsibility Allocation for Multi-Robot CBF Safety Filters",
         "heat_score": 36.74,
         "field_rank": 20,
         "badges": []
@@ -2909,7 +2907,7 @@
       {
         "paper_id": "2610.11434",
         "title": "An Embodied Multiagent Framework Based on Token Communications for Cooperative ISAC",
-        "heat_score": 52.79,
+        "heat_score": 51.5,
         "field_rank": 2,
         "badges": []
       },
@@ -2974,7 +2972,7 @@
       {
         "paper_id": "2610.07204",
         "title": "SPEAR: Five Principles for Interactive Human-Agent Alignment",
-        "heat_score": 52.79,
+        "heat_score": 51.5,
         "field_rank": 1,
         "badges": [
           "Hot"
@@ -2983,7 +2981,7 @@
       {
         "paper_id": "2610.02673",
         "title": "Asterism: Exploring and Synthesizing Scattered Observations into Literature-Grounded Hypotheses and Theories",
-        "heat_score": 52.79,
+        "heat_score": 51.5,
         "field_rank": 2,
         "badges": [
           "Hot"
@@ -3120,9 +3118,9 @@
     ],
     "math.OC": [
       {
-        "paper_id": "2610.10527",
-        "title": "Decentralized SGD under Heavy-Tailed Noise: Optimal Convergence Rates and the Role of Gradient Clipping",
-        "heat_score": 52.79,
+        "paper_id": "2604.11346",
+        "title": "Incentive Design without Hypergradients: A Social-Gradient Method",
+        "heat_score": 54.07,
         "field_rank": 1,
         "badges": [
           "Hot"
@@ -3131,18 +3129,18 @@
       {
         "paper_id": "2610.41537",
         "title": "Distributed Grid Search for Hyperparameter Tuning",
-        "heat_score": 51.5,
-        "field_rank": 3,
-        "badges": []
-      },
-      {
-        "paper_id": "2604.11346",
-        "title": "Incentive Design without Hypergradients: A Social-Gradient Method",
-        "heat_score": 51.5,
+        "heat_score": 52.79,
         "field_rank": 2,
         "badges": [
           "Hot"
         ]
+      },
+      {
+        "paper_id": "2610.10527",
+        "title": "Decentralized SGD under Heavy-Tailed Noise: Optimal Convergence Rates and the Role of Gradient Clipping",
+        "heat_score": 52.79,
+        "field_rank": 3,
+        "badges": []
       },
       {
         "paper_id": "2611.37381",
@@ -3238,33 +3236,24 @@
     ],
     "math.DS": [
       {
-        "paper_id": "2505.07244",
-        "title": "The Influence of the Memory Capacity of Neural DDEs on the Universal Approximation Property",
-        "heat_score": 53.0,
-        "field_rank": 2,
-        "badges": []
-      },
-      {
         "paper_id": "2308.01213",
         "title": "Embedding Capabilities of Neural ODEs",
-        "heat_score": 53.0,
-        "field_rank": 1,
-        "badges": [
-          "Hot"
-        ]
-      }
-    ],
-    "cs.NI": [
-      {
-        "paper_id": "2609.22486",
-        "title": "Semantics Delivery Network: Rethinking Web Retrieval Infrastructure for LLM Agents",
-        "heat_score": 60.5,
+        "heat_score": 62.0,
         "field_rank": 1,
         "badges": [
           "Hot",
           "Rising"
         ]
       },
+      {
+        "paper_id": "2505.07244",
+        "title": "The Influence of the Memory Capacity of Neural DDEs on the Universal Approximation Property",
+        "heat_score": 55.57,
+        "field_rank": 2,
+        "badges": []
+      }
+    ],
+    "cs.NI": [
       {
         "paper_id": "2511.18354",
         "title": "From Crawled to Published: A Publisher-Controlled Web Architecture for an AI-Native Internet",
@@ -3275,9 +3264,18 @@
         ]
       },
       {
+        "paper_id": "2609.22486",
+        "title": "Semantics Delivery Network: Rethinking Web Retrieval Infrastructure for LLM Agents",
+        "heat_score": 51.5,
+        "field_rank": 1,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
         "paper_id": "2609.27386",
         "title": "From Intents to Algorithms: Verified Algorithm Discovery for Transport Networks",
-        "heat_score": 36.74,
+        "heat_score": 38.02,
         "field_rank": 3,
         "badges": []
       },
@@ -3462,20 +3460,20 @@
     ],
     "cs.OS": [
       {
+        "paper_id": "2604.26963",
+        "title": "MARS: Towards High Goodput and Low KV Thrashing in Agent Serving under GPU Memory Constraints",
+        "heat_score": 16.86,
+        "field_rank": 1,
+        "badges": [
+          "Hot"
+        ]
+      },
+      {
         "paper_id": "2611.32255",
         "title": "TimeTravelContainer: A Live Forking Sandbox for Stateful Agent Exploration",
         "heat_score": 13.0,
         "field_rank": 2,
         "badges": []
-      },
-      {
-        "paper_id": "2604.26963",
-        "title": "MARS: Towards High Goodput and Low KV Thrashing in Agent Serving under GPU Memory Constraints",
-        "heat_score": 13.0,
-        "field_rank": 1,
-        "badges": [
-          "Hot"
-        ]
       },
       {
         "paper_id": "2611.08516",
@@ -3544,7 +3542,7 @@
       {
         "paper_id": "2509.00924",
         "title": "When is Fine-Tuning Scalable? Certified Recovery from Noisy Data and Linear-Cost Fine-Tuning on Structured Task Shifts",
-        "heat_score": 51.5,
+        "heat_score": 54.07,
         "field_rank": 1,
         "badges": [
           "Hot"
@@ -3553,7 +3551,7 @@
       {
         "paper_id": "2609.27853",
         "title": "Theoretical Study on the Evidential Learning-based Variational Autoencoder",
-        "heat_score": 51.5,
+        "heat_score": 52.79,
         "field_rank": 2,
         "badges": []
       },
@@ -3740,8 +3738,8 @@
         ]
       },
       {
-        "paper_id": "2610.02645",
-        "title": "Performance of Zero-determinant Strategies in Repeated Games without Discounting",
+        "paper_id": "2609.38324",
+        "title": "Multi-agent discussion gains less when dissent is withheld",
         "heat_score": 52.79,
         "field_rank": 2,
         "badges": [
@@ -3758,8 +3756,8 @@
         ]
       },
       {
-        "paper_id": "2609.38324",
-        "title": "Multi-agent discussion gains less when dissent is withheld",
+        "paper_id": "2610.02645",
+        "title": "Performance of Zero-determinant Strategies in Repeated Games without Discounting",
         "heat_score": 51.5,
         "field_rank": 4,
         "badges": []
@@ -3939,27 +3937,19 @@
     ],
     "cs.ET": [
       {
-        "paper_id": "2604.17109",
-        "title": "A fully parallel densely connected probabilistic Ising machine with inertia for real-time applications",
-        "heat_score": 20.5,
-        "field_rank": 1,
-        "badges": [
-          "Hot",
-          "Rising"
-        ]
-      },
-      {
         "paper_id": "2611.25352",
         "title": "Compiling Constraints into Neuromorphic Ising Machines",
         "heat_score": 13.0,
-        "field_rank": 2,
-        "badges": []
+        "field_rank": 1,
+        "badges": [
+          "Hot"
+        ]
       },
       {
         "paper_id": "2611.09141",
         "title": "Circuit Theory-Informed AI for Condition Monitoring in Power Electronics",
         "heat_score": 13.0,
-        "field_rank": 3,
+        "field_rank": 2,
         "badges": []
       },
       {
@@ -3981,6 +3971,13 @@
         "title": "A Voltage-controlled MTJ-CMOS Neuron Emulating Tunable Izhikevich-Inspired Dynamics",
         "heat_score": 11.5,
         "field_rank": 6,
+        "badges": []
+      },
+      {
+        "paper_id": "2604.17109",
+        "title": "A fully parallel densely connected probabilistic Ising machine with inertia for real-time applications",
+        "heat_score": 11.5,
+        "field_rank": 3,
         "badges": []
       },
       {
@@ -4180,7 +4177,7 @@
       {
         "paper_id": "2202.10883",
         "title": "Information Design in Smooth Games",
-        "heat_score": 55.36,
+        "heat_score": 51.5,
         "field_rank": 1,
         "badges": [
           "Hot"
@@ -4205,18 +4202,17 @@
     ],
     "physics.chem-ph": [
       {
-        "paper_id": "2602.04850",
-        "title": "El Agente Quntur: A research collaborator agent for quantum chemistry",
-        "heat_score": 60.5,
+        "paper_id": "2610.38145",
+        "title": "El Agente Quntur: Agentic Active-Space Selection for CASSCF",
+        "heat_score": 52.79,
         "field_rank": 1,
         "badges": [
-          "Hot",
-          "Rising"
+          "Hot"
         ]
       },
       {
-        "paper_id": "2610.38145",
-        "title": "El Agente Quntur: Agentic Active-Space Selection for CASSCF",
+        "paper_id": "2602.04850",
+        "title": "El Agente Quntur: A research collaborator agent for quantum chemistry",
         "heat_score": 51.5,
         "field_rank": 2,
         "badges": []
@@ -4274,8 +4270,8 @@
     ],
     "cs.LO": [
       {
-        "paper_id": "2609.24006",
-        "title": "Eventual and Strong Eventual Notions in Public Announcements",
+        "paper_id": "2609.14413",
+        "title": "A Hybrid Dependency-Aware Framework for Task Decomposition and Dynamic Agent Generation in Oracle-to-PostgreSQL Migration",
         "heat_score": 52.79,
         "field_rank": 1,
         "badges": [
@@ -4283,15 +4279,15 @@
         ]
       },
       {
-        "paper_id": "2510.02890",
-        "title": "Axiomatisation for an asynchronous epistemic logic with sending and receiving messages",
+        "paper_id": "2609.24006",
+        "title": "Eventual and Strong Eventual Notions in Public Announcements",
         "heat_score": 51.5,
         "field_rank": 2,
         "badges": []
       },
       {
-        "paper_id": "2609.14413",
-        "title": "A Hybrid Dependency-Aware Framework for Task Decomposition and Dynamic Agent Generation in Oracle-to-PostgreSQL Migration",
+        "paper_id": "2510.02890",
+        "title": "Axiomatisation for an asynchronous epistemic logic with sending and receiving messages",
         "heat_score": 51.5,
         "field_rank": 3,
         "badges": []
@@ -4308,7 +4304,7 @@
       {
         "paper_id": "2610.02863",
         "title": "Multi-Agent AI as a Nested Principal-Agent Problem in Private Wealth Management: Mandate Representation and Evidence Control in Switzerland, Germany and Austria",
-        "heat_score": 12.79,
+        "heat_score": 11.5,
         "field_rank": 1,
         "badges": [
           "Hot"
@@ -4383,7 +4379,7 @@
       {
         "paper_id": "2609.29756",
         "title": "Boolean threshold functions, neuron capacity, and memory retrieval",
-        "heat_score": 52.79,
+        "heat_score": 51.5,
         "field_rank": 1,
         "badges": []
       }
@@ -4401,7 +4397,7 @@
       {
         "paper_id": "2609.29958",
         "title": "Multi-Dimensional Matching",
-        "heat_score": 52.79,
+        "heat_score": 51.5,
         "field_rank": 1,
         "badges": []
       }
