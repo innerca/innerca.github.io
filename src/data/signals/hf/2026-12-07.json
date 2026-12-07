@@ -1,18 +1,18 @@
 {
   "snapshot_date": "2026-12-07",
-  "fetched_at": "2026-12-07T17:42:58Z",
-  "paper_count": 50,
+  "fetched_at": "2026-12-07T20:36:55Z",
+  "paper_count": 49,
   "papers": [
     {
       "arxiv_id": "2612.04464",
       "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-      "upvotes": 68,
+      "upvotes": 71,
       "published_at": "2026-12-02T00:00:00.000Z"
     },
     {
       "arxiv_id": "2612.07395",
       "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
-      "upvotes": 44,
+      "upvotes": 45,
       "published_at": "2026-12-04T00:00:00.000Z"
     },
     {
@@ -24,7 +24,7 @@
     {
       "arxiv_id": "2611.35062",
       "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "upvotes": 29,
+      "upvotes": 30,
       "published_at": "2026-11-25T00:00:00.000Z"
     },
     {
@@ -42,26 +42,26 @@
     {
       "arxiv_id": "2612.05783",
       "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
-      "upvotes": 20,
+      "upvotes": 22,
       "published_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.05000",
+      "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
+      "upvotes": 18,
+      "published_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.07271",
+      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "upvotes": 18,
+      "published_at": "2026-12-04T00:00:00.000Z"
     },
     {
       "arxiv_id": "2612.06392",
       "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
       "upvotes": 17,
       "published_at": "2026-12-03T00:00:00.000Z"
-    },
-    {
-      "arxiv_id": "2612.05000",
-      "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
-      "upvotes": 17,
-      "published_at": "2026-12-03T00:00:00.000Z"
-    },
-    {
-      "arxiv_id": "2612.07271",
-      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
-      "upvotes": 17,
-      "published_at": "2026-12-04T00:00:00.000Z"
     },
     {
       "arxiv_id": "2612.05284",
@@ -76,39 +76,27 @@
       "published_at": "2026-11-30T00:00:00.000Z"
     },
     {
-      "arxiv_id": "2611.38624",
-      "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
-      "upvotes": 14,
-      "published_at": "2026-11-28T00:00:00.000Z"
-    },
-    {
-      "arxiv_id": "2611.38824",
-      "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
-      "upvotes": 14,
-      "published_at": "2026-11-28T00:00:00.000Z"
-    },
-    {
       "arxiv_id": "2612.07941",
       "title": "Denoising Predictive Coding: End-to-End Generative World Models",
-      "upvotes": 12,
+      "upvotes": 13,
       "published_at": "2026-12-04T00:00:00.000Z"
-    },
-    {
-      "arxiv_id": "2611.38651",
-      "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
-      "upvotes": 12,
-      "published_at": "2026-11-28T00:00:00.000Z"
     },
     {
       "arxiv_id": "2612.06851",
       "title": "Asynchronous Agentic Poisoning",
-      "upvotes": 11,
+      "upvotes": 12,
       "published_at": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.04855",
+      "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
+      "upvotes": 12,
+      "published_at": "2026-12-03T00:00:00.000Z"
     },
     {
       "arxiv_id": "2612.06455",
       "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
-      "upvotes": 11,
+      "upvotes": 12,
       "published_at": "2026-12-03T00:00:00.000Z"
     },
     {
@@ -120,20 +108,26 @@
     {
       "arxiv_id": "2611.38708",
       "title": "Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models",
-      "upvotes": 9,
+      "upvotes": 10,
       "published_at": "2026-11-28T00:00:00.000Z"
     },
     {
       "arxiv_id": "2612.07331",
       "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
-      "upvotes": 7,
+      "upvotes": 8,
       "published_at": "2026-12-04T00:00:00.000Z"
     },
     {
       "arxiv_id": "2611.02509",
       "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
-      "upvotes": 7,
+      "upvotes": 8,
       "published_at": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2611.33165",
+      "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
+      "upvotes": 7,
+      "published_at": "2026-10-04T00:00:00.000Z"
     },
     {
       "arxiv_id": "2612.05610",
@@ -142,21 +136,15 @@
       "published_at": "2026-12-03T00:00:00.000Z"
     },
     {
-      "arxiv_id": "2611.33165",
-      "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-      "upvotes": 6,
-      "published_at": "2026-10-04T00:00:00.000Z"
-    },
-    {
       "arxiv_id": "2611.31397",
       "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
-      "upvotes": 6,
+      "upvotes": 7,
       "published_at": "2026-11-23T00:00:00.000Z"
     },
     {
       "arxiv_id": "2611.36923",
       "title": "Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes",
-      "upvotes": 5,
+      "upvotes": 6,
       "published_at": "2026-11-27T00:00:00.000Z"
     },
     {
@@ -168,14 +156,8 @@
     {
       "arxiv_id": "2612.07985",
       "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
-      "upvotes": 3,
+      "upvotes": 4,
       "published_at": "2026-12-04T00:00:00.000Z"
-    },
-    {
-      "arxiv_id": "2612.04855",
-      "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
-      "upvotes": 3,
-      "published_at": "2026-12-03T00:00:00.000Z"
     },
     {
       "arxiv_id": "2611.34292",
@@ -184,10 +166,46 @@
       "published_at": "2026-11-25T00:00:00.000Z"
     },
     {
+      "arxiv_id": "2612.07718",
+      "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
+      "upvotes": 2,
+      "published_at": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.04585",
+      "title": "Probing Pretrained Image Generators for Universal Vision Tasks",
+      "upvotes": 2,
+      "published_at": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.06456",
+      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+      "upvotes": 2,
+      "published_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.03691",
+      "title": "EventWorld: Forecasting Future Geometry from Events Alone",
+      "upvotes": 2,
+      "published_at": "2026-12-02T00:00:00.000Z"
+    },
+    {
       "arxiv_id": "2612.02063",
       "title": "Synthetic Triangulation Matting for Translucent Color-Key Assets",
       "upvotes": 2,
       "published_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.02298",
+      "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+      "upvotes": 2,
+      "published_at": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.07087",
+      "title": "Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning",
+      "upvotes": 2,
+      "published_at": "2026-12-04T00:00:00.000Z"
     },
     {
       "arxiv_id": "2612.01730",
@@ -196,16 +214,34 @@
       "published_at": "2026-12-01T00:00:00.000Z"
     },
     {
+      "arxiv_id": "2612.06252",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "upvotes": 1,
+      "published_at": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.07598",
+      "title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears",
+      "upvotes": 1,
+      "published_at": "2026-12-04T00:00:00.000Z"
+    },
+    {
       "arxiv_id": "2612.06478",
       "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
       "upvotes": 1,
       "published_at": "2026-12-03T00:00:00.000Z"
     },
     {
-      "arxiv_id": "2612.04585",
-      "title": "Probing Pretrained Image Generators for Universal Vision Tasks",
+      "arxiv_id": "2612.06945",
+      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
       "upvotes": 1,
-      "published_at": "2026-12-02T00:00:00.000Z"
+      "published_at": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "arxiv_id": "2612.07837",
+      "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+      "upvotes": 1,
+      "published_at": "2026-12-04T00:00:00.000Z"
     },
     {
       "arxiv_id": "2612.05419",
@@ -214,56 +250,14 @@
       "published_at": "2026-12-03T00:00:00.000Z"
     },
     {
-      "arxiv_id": "2612.06456",
-      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
-      "upvotes": 1,
-      "published_at": "2026-12-03T00:00:00.000Z"
-    },
-    {
-      "arxiv_id": "2612.03691",
-      "title": "EventWorld: Forecasting Future Geometry from Events Alone",
-      "upvotes": 1,
-      "published_at": "2026-12-02T00:00:00.000Z"
-    },
-    {
-      "arxiv_id": "2612.02298",
-      "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
-      "upvotes": 1,
-      "published_at": "2026-12-01T00:00:00.000Z"
-    },
-    {
-      "arxiv_id": "2612.07087",
-      "title": "Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning",
-      "upvotes": 1,
-      "published_at": "2026-12-04T00:00:00.000Z"
-    },
-    {
       "arxiv_id": "2612.00794",
       "title": "ProxyCam: Extreme-View Video Reshooting with Proxy Representation",
       "upvotes": 1,
       "published_at": "2026-12-01T00:00:00.000Z"
     },
     {
-      "arxiv_id": "2612.06945",
-      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
-      "upvotes": 0,
-      "published_at": "2026-12-04T00:00:00.000Z"
-    },
-    {
-      "arxiv_id": "2612.07837",
-      "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
-      "upvotes": 0,
-      "published_at": "2026-12-04T00:00:00.000Z"
-    },
-    {
       "arxiv_id": "2612.07857",
       "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
-      "upvotes": 0,
-      "published_at": "2026-12-04T00:00:00.000Z"
-    },
-    {
-      "arxiv_id": "2612.07718",
-      "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
       "upvotes": 0,
       "published_at": "2026-12-04T00:00:00.000Z"
     },
