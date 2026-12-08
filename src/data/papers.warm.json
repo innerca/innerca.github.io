@@ -460663,6 +460663,89 @@
     ]
   },
   {
+    "id": "2607.09025",
+    "source": "arxiv",
+    "sourceId": "https://arxiv.org/abs/2607.09025",
+    "url": "https://arxiv.org/abs/2607.09025",
+    "title": {
+      "zh": "Evolutionary Intelligence for Scientific Discovery: From Evolutionary Computation to Cumulative Discovery Systems",
+      "en": "Evolutionary Intelligence for Scientific Discovery: From Evolutionary Computation to Cumulative Discovery Systems"
+    },
+    "summary": {
+      "zh": "Artificial intelligence (AI) is shifting scientific discovery from task-specific workflows towards autonomous systems that organize exploration with experimental and human feedback in open-ended candidate spaces. Evolutionary computation (EC) provides a computational basis for feedback-driven discovery because population-based search can maintain diverse scientific candidates while steering exploration through accumulated evidence. However, EC predominantly focuses on candidate refinement for predefined problems, whereas cumulative discovery requires experience retention. To bridge this gap, this review introduces evolutionary intelligence (EI) for scientific discovery. EI characterizes scientific AI systems that sustain exploration by linking candidate refinement with experience retention across evolutionary cycles. We introduce a five-dimensional analytical framework that asks what evolves, how candidates change, why candidates are selected, where feedback originates, and when evolution occurs. This framework clarifies how EI transforms isolated search trajectories into cumulative scientific insight. We further demonstrate this paradigm across diverse discovery modes, from evolving concrete scientific entities to orchestrating automated research workflows. Finally, we identify critical bottlenecks regarding evaluation, process traceability, and shared infrastructure, providing a concrete roadmap for advancing the transition from EC to EI in scientific discovery.",
+      "en": "Artificial intelligence (AI) is shifting scientific discovery from task-specific workflows towards autonomous systems that organize exploration with experimental and human feedback in open-ended candidate spaces. Evolutionary computation (EC) provides a computational basis for feedback-driven discovery because population-based search can maintain diverse scientific candidates while steering exploration through accumulated evidence. However, EC predominantly focuses on candidate refinement for predefined problems, whereas cumulative discovery requires experience retention. To bridge this gap, this review introduces evolutionary intelligence (EI) for scientific discovery. EI characterizes scientific AI systems that sustain exploration by linking candidate refinement with experience retention across evolutionary cycles. We introduce a five-dimensional analytical framework that asks what evolves, how candidates change, why candidates are selected, where feedback originates, and when evolution occurs. This framework clarifies how EI transforms isolated search trajectories into cumulative scientific insight. We further demonstrate this paradigm across diverse discovery modes, from evolving concrete scientific entities to orchestrating automated research workflows. Finally, we identify critical bottlenecks regarding evaluation, process traceability, and shared infrastructure, providing a concrete roadmap for advancing the transition from EC to EI in scientific discovery."
+    },
+    "core_points": {
+      "zh": "",
+      "en": ""
+    },
+    "authors": [
+      {
+        "name": "Chao Wang"
+      },
+      {
+        "name": "Lingling Li"
+      },
+      {
+        "name": "Fang Liu"
+      },
+      {
+        "name": "Licheng Jiao"
+      }
+    ],
+    "date": "2026-07-13",
+    "updatedDate": null,
+    "addedDate": "2026-07-13",
+    "categories": [
+      "cs.NE",
+      "cs.AI",
+      "cs.CE"
+    ],
+    "tags": [],
+    "entities": [],
+    "citeCount": 2,
+    "isTrending": false,
+    "status": "discovered",
+    "sources": [
+      {
+        "key": "arxiv",
+        "sourceId": "2607.09025",
+        "url": "https://arxiv.org/abs/2607.09025",
+        "lastCrawled": "2026-12-08",
+        "citeCount": 2
+      }
+    ],
+    "curation": [
+      {
+        "field": "all",
+        "generatedBy": "scraper",
+        "confidence": 0.9,
+        "timestamp": "2026-07-13T08:38:27.609Z",
+        "requiresReview": false
+      }
+    ],
+    "crawlHistory": [
+      {
+        "source": "arxiv",
+        "timestamp": "2026-07-13T08:38:27.609Z",
+        "status": "success",
+        "papersFound": 145
+      },
+      {
+        "source": "arxiv",
+        "timestamp": "2026-07-13T10:25:45.074Z",
+        "status": "success",
+        "papersFound": 145
+      },
+      {
+        "source": "arxiv",
+        "timestamp": "2026-12-08T17:15:17.084Z",
+        "status": "success",
+        "papersFound": 207
+      }
+    ]
+  },
+  {
     "id": "2607.09493",
     "source": "arxiv",
     "sourceId": "https://arxiv.org/abs/2607.09493",
@@ -470133,83 +470216,6 @@
         "url": "https://arxiv.org/abs/2607.08791",
         "lastCrawled": "2026-10-10",
         "citeCount": 0
-      }
-    ],
-    "curation": [
-      {
-        "field": "all",
-        "generatedBy": "scraper",
-        "confidence": 0.9,
-        "timestamp": "2026-07-13T08:38:27.609Z",
-        "requiresReview": false
-      }
-    ],
-    "crawlHistory": [
-      {
-        "source": "arxiv",
-        "timestamp": "2026-07-13T08:38:27.609Z",
-        "status": "success",
-        "papersFound": 145
-      },
-      {
-        "source": "arxiv",
-        "timestamp": "2026-07-13T10:25:45.074Z",
-        "status": "success",
-        "papersFound": 145
-      }
-    ]
-  },
-  {
-    "id": "2607.09025",
-    "source": "arxiv",
-    "sourceId": "https://arxiv.org/abs/2607.09025",
-    "url": "https://arxiv.org/abs/2607.09025",
-    "title": {
-      "zh": "Evolutionary Intelligence for Scientific Discovery: From Evolutionary Computation to Cumulative Discovery Systems",
-      "en": "Evolutionary Intelligence for Scientific Discovery: From Evolutionary Computation to Cumulative Discovery Systems"
-    },
-    "summary": {
-      "zh": "Artificial intelligence (AI) is shifting scientific discovery from task-specific workflows towards autonomous systems that organize exploration with experimental and human feedback in open-ended candidate spaces. Evolutionary computation (EC) provides a computational basis for feedback-driven discovery because population-based search can maintain diverse scientific candidates while steering exploration through accumulated evidence. However, EC predominantly focuses on candidate refinement for predefined problems, whereas cumulative discovery requires experience retention. To bridge this gap, this review introduces evolutionary intelligence (EI) for scientific discovery. EI characterizes scientific AI systems that sustain exploration by linking candidate refinement with experience retention across evolutionary cycles. We introduce a five-dimensional analytical framework that asks what evolves, how candidates change, why candidates are selected, where feedback originates, and when evolution occurs. This framework clarifies how EI transforms isolated search trajectories into cumulative scientific insight. We further demonstrate this paradigm across diverse discovery modes, from evolving concrete scientific entities to orchestrating automated research workflows. Finally, we identify critical bottlenecks regarding evaluation, process traceability, and shared infrastructure, providing a concrete roadmap for advancing the transition from EC to EI in scientific discovery.",
-      "en": "Artificial intelligence (AI) is shifting scientific discovery from task-specific workflows towards autonomous systems that organize exploration with experimental and human feedback in open-ended candidate spaces. Evolutionary computation (EC) provides a computational basis for feedback-driven discovery because population-based search can maintain diverse scientific candidates while steering exploration through accumulated evidence. However, EC predominantly focuses on candidate refinement for predefined problems, whereas cumulative discovery requires experience retention. To bridge this gap, this review introduces evolutionary intelligence (EI) for scientific discovery. EI characterizes scientific AI systems that sustain exploration by linking candidate refinement with experience retention across evolutionary cycles. We introduce a five-dimensional analytical framework that asks what evolves, how candidates change, why candidates are selected, where feedback originates, and when evolution occurs. This framework clarifies how EI transforms isolated search trajectories into cumulative scientific insight. We further demonstrate this paradigm across diverse discovery modes, from evolving concrete scientific entities to orchestrating automated research workflows. Finally, we identify critical bottlenecks regarding evaluation, process traceability, and shared infrastructure, providing a concrete roadmap for advancing the transition from EC to EI in scientific discovery."
-    },
-    "core_points": {
-      "zh": "",
-      "en": ""
-    },
-    "authors": [
-      {
-        "name": "Chao Wang"
-      },
-      {
-        "name": "Lingling Li"
-      },
-      {
-        "name": "Fang Liu"
-      },
-      {
-        "name": "Licheng Jiao"
-      }
-    ],
-    "date": "2026-07-13",
-    "updatedDate": null,
-    "addedDate": "2026-07-13",
-    "categories": [
-      "cs.NE",
-      "cs.AI",
-      "cs.CE"
-    ],
-    "tags": [],
-    "entities": [],
-    "citeCount": 1,
-    "isTrending": false,
-    "status": "discovered",
-    "sources": [
-      {
-        "key": "arxiv",
-        "sourceId": "2607.09025",
-        "url": "https://arxiv.org/abs/2607.09025",
-        "lastCrawled": "2026-10-10",
-        "citeCount": 1
       }
     ],
     "curation": [
@@ -565807,6 +565813,83 @@
     ]
   },
   {
+    "id": "2603.17049",
+    "source": "arxiv",
+    "sourceId": "https://arxiv.org/abs/2603.17049",
+    "url": "https://arxiv.org/abs/2603.17049",
+    "title": {
+      "zh": "Attractor-Keyed Memory",
+      "en": "Attractor-Keyed Memory"
+    },
+    "summary": {
+      "zh": "Physical selectors (lasers choosing a mode, Ising machines settling on a ground state, condensates occupying a spin state) produce high-dimensional signatures at the moment of decision: full field amplitudes, multimode interference patterns, or scattering responses. These signatures are richer than the winner's index, yet they are routinely discarded. We show that when the signatures are repeatable across trials (stereotyped) and linearly independent across routes, a single linear decoder compiled from calibration data maps them to arbitrary payloads, merging selection and memory access into one event and eliminating the fetch that dominates latency and energy in sparse routing architectures. The construction requires one SVD of measured device responses, which certifies capability and bounds worst-case error for any downstream payload before the task is chosen. Runtime error separates into two independently diagnosable channels, decoding fidelity (controlled by dictionary conditioning $\\sigma_{\\min}(\\Phi)$) and routing reliability (controlled by the margin-to-noise ratio $\\Delta/T_{\\mathrm{eff}}$), each with a distinct physical origin and targeted remedy. We derive the full error decomposition, give Ising-machine selector constructions, and validate the predicted scalings on synthetic speckle-signature simulations across three measurement modalities. No hardware demonstration exists; we provide a falsifiable four-step experimental protocol specifying what a first experiment must measure. Whether real device signatures satisfy stereotypy is the central open question.",
+      "en": "Physical selectors (lasers choosing a mode, Ising machines settling on a ground state, condensates occupying a spin state) produce high-dimensional signatures at the moment of decision: full field amplitudes, multimode interference patterns, or scattering responses. These signatures are richer than the winner's index, yet they are routinely discarded. We show that when the signatures are repeatable across trials (stereotyped) and linearly independent across routes, a single linear decoder compiled from calibration data maps them to arbitrary payloads, merging selection and memory access into one event and eliminating the fetch that dominates latency and energy in sparse routing architectures. The construction requires one SVD of measured device responses, which certifies capability and bounds worst-case error for any downstream payload before the task is chosen. Runtime error separates into two independently diagnosable channels, decoding fidelity (controlled by dictionary conditioning $\\sigma_{\\min}(\\Phi)$) and routing reliability (controlled by the margin-to-noise ratio $\\Delta/T_{\\mathrm{eff}}$), each with a distinct physical origin and targeted remedy. We derive the full error decomposition, give Ising-machine selector constructions, and validate the predicted scalings on synthetic speckle-signature simulations across three measurement modalities. No hardware demonstration exists; we provide a falsifiable four-step experimental protocol specifying what a first experiment must measure. Whether real device signatures satisfy stereotypy is the central open question."
+    },
+    "core_points": {
+      "zh": "",
+      "en": ""
+    },
+    "authors": [
+      {
+        "name": "Natalia G. Berloff"
+      }
+    ],
+    "date": "2026-06-29",
+    "updatedDate": null,
+    "addedDate": "2026-06-29",
+    "categories": [
+      "physics.optics",
+      "cond-mat.dis-nn",
+      "cs.ET",
+      "cs.IT",
+      "cs.NE",
+      "math.IT"
+    ],
+    "tags": [],
+    "entities": [],
+    "citeCount": 0,
+    "isTrending": false,
+    "status": "discovered",
+    "sources": [
+      {
+        "key": "arxiv",
+        "sourceId": "2603.17049",
+        "url": "https://arxiv.org/abs/2603.17049",
+        "lastCrawled": "2026-12-08",
+        "citeCount": 0
+      }
+    ],
+    "curation": [
+      {
+        "field": "all",
+        "generatedBy": "scraper",
+        "confidence": 0.9,
+        "timestamp": "2026-06-29T10:14:33.950Z",
+        "requiresReview": false
+      }
+    ],
+    "crawlHistory": [
+      {
+        "source": "arxiv",
+        "timestamp": "2026-06-29T10:14:33.950Z",
+        "status": "success",
+        "papersFound": 155
+      },
+      {
+        "source": "arxiv",
+        "timestamp": "2026-06-29T11:58:59.493Z",
+        "status": "success",
+        "papersFound": 155
+      },
+      {
+        "source": "arxiv",
+        "timestamp": "2026-12-08T17:15:17.084Z",
+        "status": "success",
+        "papersFound": 207
+      }
+    ]
+  },
+  {
     "id": "2606.28109",
     "source": "arxiv",
     "sourceId": "https://arxiv.org/abs/2606.28109",
@@ -576735,77 +576818,6 @@
         "url": "https://arxiv.org/abs/2606.27892",
         "lastCrawled": "2026-09-26",
         "citeCount": 1
-      }
-    ],
-    "curation": [
-      {
-        "field": "all",
-        "generatedBy": "scraper",
-        "confidence": 0.9,
-        "timestamp": "2026-06-29T10:14:33.950Z",
-        "requiresReview": false
-      }
-    ],
-    "crawlHistory": [
-      {
-        "source": "arxiv",
-        "timestamp": "2026-06-29T10:14:33.950Z",
-        "status": "success",
-        "papersFound": 155
-      },
-      {
-        "source": "arxiv",
-        "timestamp": "2026-06-29T11:58:59.493Z",
-        "status": "success",
-        "papersFound": 155
-      }
-    ]
-  },
-  {
-    "id": "2603.17049",
-    "source": "arxiv",
-    "sourceId": "https://arxiv.org/abs/2603.17049",
-    "url": "https://arxiv.org/abs/2603.17049",
-    "title": {
-      "zh": "Attractor-Keyed Memory",
-      "en": "Attractor-Keyed Memory"
-    },
-    "summary": {
-      "zh": "Physical selectors (lasers choosing a mode, Ising machines settling on a ground state, condensates occupying a spin state) produce high-dimensional signatures at the moment of decision: full field amplitudes, multimode interference patterns, or scattering responses. These signatures are richer than the winner's index, yet they are routinely discarded. We show that when the signatures are repeatable across trials (stereotyped) and linearly independent across routes, a single linear decoder compiled from calibration data maps them to arbitrary payloads, merging selection and memory access into one event and eliminating the fetch that dominates latency and energy in sparse routing architectures. The construction requires one SVD of measured device responses, which certifies capability and bounds worst-case error for any downstream payload before the task is chosen. Runtime error separates into two independently diagnosable channels, decoding fidelity (controlled by dictionary conditioning $\\sigma_{\\min}(\\Phi)$) and routing reliability (controlled by the margin-to-noise ratio $\\Delta/T_{\\mathrm{eff}}$), each with a distinct physical origin and targeted remedy. We derive the full error decomposition, give Ising-machine selector constructions, and validate the predicted scalings on synthetic speckle-signature simulations across three measurement modalities. No hardware demonstration exists; we provide a falsifiable four-step experimental protocol specifying what a first experiment must measure. Whether real device signatures satisfy stereotypy is the central open question.",
-      "en": "Physical selectors (lasers choosing a mode, Ising machines settling on a ground state, condensates occupying a spin state) produce high-dimensional signatures at the moment of decision: full field amplitudes, multimode interference patterns, or scattering responses. These signatures are richer than the winner's index, yet they are routinely discarded. We show that when the signatures are repeatable across trials (stereotyped) and linearly independent across routes, a single linear decoder compiled from calibration data maps them to arbitrary payloads, merging selection and memory access into one event and eliminating the fetch that dominates latency and energy in sparse routing architectures. The construction requires one SVD of measured device responses, which certifies capability and bounds worst-case error for any downstream payload before the task is chosen. Runtime error separates into two independently diagnosable channels, decoding fidelity (controlled by dictionary conditioning $\\sigma_{\\min}(\\Phi)$) and routing reliability (controlled by the margin-to-noise ratio $\\Delta/T_{\\mathrm{eff}}$), each with a distinct physical origin and targeted remedy. We derive the full error decomposition, give Ising-machine selector constructions, and validate the predicted scalings on synthetic speckle-signature simulations across three measurement modalities. No hardware demonstration exists; we provide a falsifiable four-step experimental protocol specifying what a first experiment must measure. Whether real device signatures satisfy stereotypy is the central open question."
-    },
-    "core_points": {
-      "zh": "",
-      "en": ""
-    },
-    "authors": [
-      {
-        "name": "Natalia G. Berloff"
-      }
-    ],
-    "date": "2026-06-29",
-    "updatedDate": null,
-    "addedDate": "2026-06-29",
-    "categories": [
-      "physics.optics",
-      "cond-mat.dis-nn",
-      "cs.ET",
-      "cs.IT",
-      "cs.NE",
-      "math.IT"
-    ],
-    "tags": [],
-    "entities": [],
-    "citeCount": 0,
-    "isTrending": false,
-    "status": "discovered",
-    "sources": [
-      {
-        "key": "arxiv",
-        "sourceId": "2603.17049",
-        "url": "https://arxiv.org/abs/2603.17049",
-        "lastCrawled": "2026-09-26",
-        "citeCount": 0
       }
     ],
     "curation": [
@@ -759598,6 +759610,93 @@
     ]
   },
   {
+    "id": "2506.23546",
+    "source": "arxiv",
+    "sourceId": "https://arxiv.org/abs/2506.23546",
+    "url": "https://arxiv.org/abs/2506.23546",
+    "title": {
+      "zh": "Neural Langevin Machine: a local asymmetric learning rule can be creative",
+      "en": "Neural Langevin Machine: a local asymmetric learning rule can be creative"
+    },
+    "summary": {
+      "zh": "Fixed points of recurrent neural networks can be leveraged to store and generate information. These fixed points can be captured by the Boltzmann-Gibbs measure, which leads to neural Langevin dynamics that can be used to find them for generative learning of a real dataset. We call this type of generative model a neural Langevin machine, which derives an asymmetric and firing-rate-speed adjusted learning rule requiring only local neural signals, thereby bearing biological relevance in terms of local predictive learning. An interesting out-of-equilibrium regime of the generative process is revealed, together with a memorization-to-generalization transition with increasing training data size. The neuro-inspired machine can also realize a continuous exploration of the phase space for different kinds of generative images and can denoise a corrupted image as well.",
+      "en": "Fixed points of recurrent neural networks can be leveraged to store and generate information. These fixed points can be captured by the Boltzmann-Gibbs measure, which leads to neural Langevin dynamics that can be used to find them for generative learning of a real dataset. We call this type of generative model a neural Langevin machine, which derives an asymmetric and firing-rate-speed adjusted learning rule requiring only local neural signals, thereby bearing biological relevance in terms of local predictive learning. An interesting out-of-equilibrium regime of the generative process is revealed, together with a memorization-to-generalization transition with increasing training data size. The neuro-inspired machine can also realize a continuous exploration of the phase space for different kinds of generative images and can denoise a corrupted image as well."
+    },
+    "core_points": {
+      "zh": "",
+      "en": ""
+    },
+    "authors": [
+      {
+        "name": "Zhendong Yu"
+      },
+      {
+        "name": "Weizhong Huang"
+      },
+      {
+        "name": "Haiping Huang"
+      }
+    ],
+    "date": "2026-06-04",
+    "updatedDate": null,
+    "addedDate": "2026-06-04",
+    "categories": [
+      "q-bio.NC",
+      "cond-mat.dis-nn",
+      "cs.LG",
+      "cs.NE"
+    ],
+    "tags": [],
+    "entities": [],
+    "citeCount": 5,
+    "isTrending": false,
+    "status": "discovered",
+    "sources": [
+      {
+        "key": "arxiv",
+        "sourceId": "2506.23546",
+        "url": "https://arxiv.org/abs/2506.23546",
+        "lastCrawled": "2026-12-08",
+        "citeCount": 5
+      }
+    ],
+    "curation": [
+      {
+        "field": "all",
+        "generatedBy": "scraper",
+        "confidence": 0.9,
+        "timestamp": "2026-06-04T09:37:38.679Z",
+        "requiresReview": false
+      }
+    ],
+    "crawlHistory": [
+      {
+        "source": "arxiv",
+        "timestamp": "2026-06-04T09:37:38.679Z",
+        "status": "success",
+        "papersFound": 179
+      },
+      {
+        "source": "arxiv",
+        "timestamp": "2026-06-04T10:39:00.760Z",
+        "status": "success",
+        "papersFound": 179
+      },
+      {
+        "source": "arxiv",
+        "timestamp": "2026-09-18T10:06:10.250Z",
+        "status": "success",
+        "papersFound": 170
+      },
+      {
+        "source": "arxiv",
+        "timestamp": "2026-12-08T17:15:17.084Z",
+        "status": "success",
+        "papersFound": 207
+      }
+    ]
+  },
+  {
     "id": "2606.04547",
     "source": "arxiv",
     "sourceId": "https://arxiv.org/abs/2606.04547",
@@ -759881,87 +759980,6 @@
     ],
     "hf_featured": true,
     "hf_last_seen": "2026-06-04"
-  },
-  {
-    "id": "2506.23546",
-    "source": "arxiv",
-    "sourceId": "https://arxiv.org/abs/2506.23546",
-    "url": "https://arxiv.org/abs/2506.23546",
-    "title": {
-      "zh": "Neural Langevin Machine: a local asymmetric learning rule can be creative",
-      "en": "Neural Langevin Machine: a local asymmetric learning rule can be creative"
-    },
-    "summary": {
-      "zh": "Fixed points of recurrent neural networks can be leveraged to store and generate information. These fixed points can be captured by the Boltzmann-Gibbs measure, which leads to neural Langevin dynamics that can be used to find them for generative learning of a real dataset. We call this type of generative model a neural Langevin machine, which derives an asymmetric and firing-rate-speed adjusted learning rule requiring only local neural signals, thereby bearing biological relevance in terms of local predictive learning. An interesting out-of-equilibrium regime of the generative process is revealed, together with a memorization-to-generalization transition with increasing training data size. The neuro-inspired machine can also realize a continuous exploration of the phase space for different kinds of generative images and can denoise a corrupted image as well.",
-      "en": "Fixed points of recurrent neural networks can be leveraged to store and generate information. These fixed points can be captured by the Boltzmann-Gibbs measure, which leads to neural Langevin dynamics that can be used to find them for generative learning of a real dataset. We call this type of generative model a neural Langevin machine, which derives an asymmetric and firing-rate-speed adjusted learning rule requiring only local neural signals, thereby bearing biological relevance in terms of local predictive learning. An interesting out-of-equilibrium regime of the generative process is revealed, together with a memorization-to-generalization transition with increasing training data size. The neuro-inspired machine can also realize a continuous exploration of the phase space for different kinds of generative images and can denoise a corrupted image as well."
-    },
-    "core_points": {
-      "zh": "",
-      "en": ""
-    },
-    "authors": [
-      {
-        "name": "Zhendong Yu"
-      },
-      {
-        "name": "Weizhong Huang"
-      },
-      {
-        "name": "Haiping Huang"
-      }
-    ],
-    "date": "2026-06-04",
-    "updatedDate": null,
-    "addedDate": "2026-06-04",
-    "categories": [
-      "q-bio.NC",
-      "cond-mat.dis-nn",
-      "cs.LG",
-      "cs.NE"
-    ],
-    "tags": [],
-    "entities": [],
-    "citeCount": 3,
-    "isTrending": false,
-    "status": "discovered",
-    "sources": [
-      {
-        "key": "arxiv",
-        "sourceId": "2506.23546",
-        "url": "https://arxiv.org/abs/2506.23546",
-        "lastCrawled": "2026-09-18",
-        "citeCount": 0
-      }
-    ],
-    "curation": [
-      {
-        "field": "all",
-        "generatedBy": "scraper",
-        "confidence": 0.9,
-        "timestamp": "2026-06-04T09:37:38.679Z",
-        "requiresReview": false
-      }
-    ],
-    "crawlHistory": [
-      {
-        "source": "arxiv",
-        "timestamp": "2026-06-04T09:37:38.679Z",
-        "status": "success",
-        "papersFound": 179
-      },
-      {
-        "source": "arxiv",
-        "timestamp": "2026-06-04T10:39:00.760Z",
-        "status": "success",
-        "papersFound": 179
-      },
-      {
-        "source": "arxiv",
-        "timestamp": "2026-09-18T10:06:10.250Z",
-        "status": "success",
-        "papersFound": 170
-      }
-    ]
   },
   {
     "id": "2606.05040",
@@ -1499646,6 +1499664,73 @@
     ]
   },
   {
+    "id": "2602.17875",
+    "source": "arxiv",
+    "sourceId": "https://arxiv.org/abs/2602.17875v1",
+    "url": "https://arxiv.org/abs/2602.17875v1",
+    "title": {
+      "zh": "MultiVer: Zero-Shot Multi-Agent Vulnerability Detection",
+      "en": "MultiVer: Zero-Shot Multi-Agent Vulnerability Detection"
+    },
+    "summary": {
+      "zh": "We present MultiVer, a zero-shot multi-agent system for vulnerability detection that achieves state-of-the-art recall without fine-tuning. A four-agent ensemble (security, correctness, performance, style) with union voting achieves 82.7% recall on PyVul, exceeding fine-tuned GPT-3.5 (81.3%) by 1.4 percentage points -- the first zeroshot system to surpass fine-tuned performance on this benchmark. On SecurityEval, the same architecture achieves 91.7% detection rate, matching specialized systems. The recall improvement comes at a precision cost: 48.8% precision versus 63.9% for fine-tuned baselines, yielding 61.4% F1. Ablation experiments isolate component contributions: the multi-agent ensemble adds 17 percentage points recall over single-agent security analysis. These results demonstrate that for security applications where false negatives are costlier than false positives, zero-shot multi-agent ensembles can match and exceed fine-tuned models on the metric that matters most.",
+      "en": "We present MultiVer, a zero-shot multi-agent system for vulnerability detection that achieves state-of-the-art recall without fine-tuning. A four-agent ensemble (security, correctness, performance, style) with union voting achieves 82.7% recall on PyVul, exceeding fine-tuned GPT-3.5 (81.3%) by 1.4 percentage points -- the first zeroshot system to surpass fine-tuned performance on this benchmark. On SecurityEval, the same architecture achieves 91.7% detection rate, matching specialized systems. The recall improvement comes at a precision cost: 48.8% precision versus 63.9% for fine-tuned baselines, yielding 61.4% F1. Ablation experiments isolate component contributions: the multi-agent ensemble adds 17 percentage points recall over single-agent security analysis. These results demonstrate that for security applications where false negatives are costlier than false positives, zero-shot multi-agent ensembles can match and exceed fine-tuned models on the metric that matters most."
+    },
+    "core_points": {
+      "zh": "",
+      "en": ""
+    },
+    "authors": [
+      {
+        "name": "Shreshth Rajan"
+      }
+    ],
+    "date": "2026-02-19",
+    "updatedDate": "2026-02-19",
+    "addedDate": "2026-05-07",
+    "categories": [
+      "cs.MA",
+      "cs.AI"
+    ],
+    "tags": [],
+    "entities": [],
+    "citeCount": 2,
+    "isTrending": false,
+    "status": "discovered",
+    "sources": [
+      {
+        "key": "arxiv",
+        "sourceId": "2602.17875",
+        "url": "https://arxiv.org/abs/2602.17875v1",
+        "lastCrawled": "2026-12-08",
+        "citeCount": 2
+      }
+    ],
+    "curation": [
+      {
+        "field": "all",
+        "generatedBy": "scraper",
+        "confidence": 0.9,
+        "timestamp": "2026-05-07T14:29:49.348Z",
+        "requiresReview": false
+      }
+    ],
+    "crawlHistory": [
+      {
+        "source": "arxiv",
+        "timestamp": "2026-05-07T14:29:49.348Z",
+        "status": "success",
+        "papersFound": 9812
+      },
+      {
+        "source": "arxiv",
+        "timestamp": "2026-12-08T17:15:20.098Z",
+        "status": "success",
+        "papersFound": 207
+      }
+    ]
+  },
+  {
     "id": "2602.17544",
     "source": "arxiv",
     "sourceId": "https://arxiv.org/abs/2602.17544v1",
@@ -1501978,67 +1502063,6 @@
         "key": "arxiv",
         "sourceId": "2602.17641",
         "url": "https://arxiv.org/abs/2602.17641v1",
-        "lastCrawled": "2026-05-20",
-        "citeCount": 1
-      }
-    ],
-    "curation": [
-      {
-        "field": "all",
-        "generatedBy": "scraper",
-        "confidence": 0.9,
-        "timestamp": "2026-05-07T14:29:49.348Z",
-        "requiresReview": false
-      }
-    ],
-    "crawlHistory": [
-      {
-        "source": "arxiv",
-        "timestamp": "2026-05-07T14:29:49.348Z",
-        "status": "success",
-        "papersFound": 9812
-      }
-    ]
-  },
-  {
-    "id": "2602.17875",
-    "source": "arxiv",
-    "sourceId": "https://arxiv.org/abs/2602.17875v1",
-    "url": "https://arxiv.org/abs/2602.17875v1",
-    "title": {
-      "zh": "MultiVer: Zero-Shot Multi-Agent Vulnerability Detection",
-      "en": "MultiVer: Zero-Shot Multi-Agent Vulnerability Detection"
-    },
-    "summary": {
-      "zh": "We present MultiVer, a zero-shot multi-agent system for vulnerability detection that achieves state-of-the-art recall without fine-tuning. A four-agent ensemble (security, correctness, performance, style) with union voting achieves 82.7% recall on PyVul, exceeding fine-tuned GPT-3.5 (81.3%) by 1.4 percentage points -- the first zeroshot system to surpass fine-tuned performance on this benchmark. On SecurityEval, the same architecture achieves 91.7% detection rate, matching specialized systems. The recall improvement comes at a precision cost: 48.8% precision versus 63.9% for fine-tuned baselines, yielding 61.4% F1. Ablation experiments isolate component contributions: the multi-agent ensemble adds 17 percentage points recall over single-agent security analysis. These results demonstrate that for security applications where false negatives are costlier than false positives, zero-shot multi-agent ensembles can match and exceed fine-tuned models on the metric that matters most.",
-      "en": "We present MultiVer, a zero-shot multi-agent system for vulnerability detection that achieves state-of-the-art recall without fine-tuning. A four-agent ensemble (security, correctness, performance, style) with union voting achieves 82.7% recall on PyVul, exceeding fine-tuned GPT-3.5 (81.3%) by 1.4 percentage points -- the first zeroshot system to surpass fine-tuned performance on this benchmark. On SecurityEval, the same architecture achieves 91.7% detection rate, matching specialized systems. The recall improvement comes at a precision cost: 48.8% precision versus 63.9% for fine-tuned baselines, yielding 61.4% F1. Ablation experiments isolate component contributions: the multi-agent ensemble adds 17 percentage points recall over single-agent security analysis. These results demonstrate that for security applications where false negatives are costlier than false positives, zero-shot multi-agent ensembles can match and exceed fine-tuned models on the metric that matters most."
-    },
-    "core_points": {
-      "zh": "",
-      "en": ""
-    },
-    "authors": [
-      {
-        "name": "Shreshth Rajan"
-      }
-    ],
-    "date": "2026-02-19",
-    "updatedDate": "2026-02-19",
-    "addedDate": "2026-05-07",
-    "categories": [
-      "cs.MA",
-      "cs.AI"
-    ],
-    "tags": [],
-    "entities": [],
-    "citeCount": 1,
-    "isTrending": false,
-    "status": "discovered",
-    "sources": [
-      {
-        "key": "arxiv",
-        "sourceId": "2602.17875",
-        "url": "https://arxiv.org/abs/2602.17875v1",
         "lastCrawled": "2026-05-20",
         "citeCount": 1
       }
